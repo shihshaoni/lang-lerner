@@ -1,0 +1,4562 @@
+[
+  {
+    "id": 1,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to be",
+    "languages": {
+      "french": {
+        "verb": "être",
+        "conjugation": {
+          "je": "suis",
+          "tu": "es",
+          "il/elle": "est",
+          "nous": "sommes",
+          "vous": "êtes",
+          "ils/elles": "sont"
+        },
+        "example": "Je suis médecin.",
+        "translation": "I am a doctor."
+      },
+      "spanish": {
+        "verb": "ser",
+        "conjugation": {
+          "yo": "soy",
+          "tú": "eres",
+          "él/ella": "es",
+          "nosotros": "somos",
+          "vosotros": "sois",
+          "ellos/ellas": "son"
+        },
+        "example": "Yo soy médico.",
+        "translation": "I am a doctor."
+      },
+      "italian": {
+        "verb": "essere",
+        "conjugation": {
+          "io": "sono",
+          "tu": "sei",
+          "lui/lei": "è",
+          "noi": "siamo",
+          "voi": "siete",
+          "loro": "sono"
+        },
+        "example": "Io sono medico.",
+        "translation": "I am a doctor."
+      }
+    },
+    "grammar_comparison": "Spanish 'ser' = permanent states. French 'être' and Italian 'essere' cover all uses of 'to be'."
+  },
+  {
+    "id": 2,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to have",
+    "languages": {
+      "french": {
+        "verb": "avoir",
+        "conjugation": {
+          "je": "ai",
+          "tu": "as",
+          "il/elle": "a",
+          "nous": "avons",
+          "vous": "avez",
+          "ils/elles": "ont"
+        },
+        "example": "J'ai un chat.",
+        "translation": "I have a cat."
+      },
+      "spanish": {
+        "verb": "tener",
+        "conjugation": {
+          "yo": "tengo",
+          "tú": "tienes",
+          "él/ella": "tiene",
+          "nosotros": "tenemos",
+          "vosotros": "tenéis",
+          "ellos/ellas": "tienen"
+        },
+        "example": "Tengo un gato.",
+        "translation": "I have a cat."
+      },
+      "italian": {
+        "verb": "avere",
+        "conjugation": {
+          "io": "ho",
+          "tu": "hai",
+          "lui/lei": "ha",
+          "noi": "abbiamo",
+          "voi": "avete",
+          "loro": "hanno"
+        },
+        "example": "Ho un gatto.",
+        "translation": "I have a cat."
+      }
+    },
+    "grammar_comparison": "Spanish 'tener' from Latin 'tenēre' (to hold). French 'avoir' and Italian 'avere' from Latin 'habēre'."
+  },
+  {
+    "id": 3,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to do / make",
+    "languages": {
+      "french": {
+        "verb": "faire",
+        "conjugation": {
+          "je": "fais",
+          "tu": "fais",
+          "il/elle": "fait",
+          "nous": "faisons",
+          "vous": "faites",
+          "ils/elles": "font"
+        },
+        "example": "Je fais mes devoirs.",
+        "translation": "I do my homework."
+      },
+      "spanish": {
+        "verb": "hacer",
+        "conjugation": {
+          "yo": "hago",
+          "tú": "haces",
+          "él/ella": "hace",
+          "nosotros": "hacemos",
+          "vosotros": "hacéis",
+          "ellos/ellas": "hacen"
+        },
+        "example": "Hago mis deberes.",
+        "translation": "I do my homework."
+      },
+      "italian": {
+        "verb": "fare",
+        "conjugation": {
+          "io": "faccio",
+          "tu": "fai",
+          "lui/lei": "fa",
+          "noi": "facciamo",
+          "voi": "fate",
+          "loro": "fanno"
+        },
+        "example": "Faccio i compiti.",
+        "translation": "I do my homework."
+      }
+    },
+    "grammar_comparison": "All from Latin 'facere'. Spanish f→h shift gives 'hacer'. French 'faire' and Italian 'fare' stay closer to Latin."
+  },
+  {
+    "id": 4,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to go",
+    "languages": {
+      "french": {
+        "verb": "aller",
+        "conjugation": {
+          "je": "vais",
+          "tu": "vas",
+          "il/elle": "va",
+          "nous": "allons",
+          "vous": "allez",
+          "ils/elles": "vont"
+        },
+        "example": "Je vais à l'école.",
+        "translation": "I go to school."
+      },
+      "spanish": {
+        "verb": "ir",
+        "conjugation": {
+          "yo": "voy",
+          "tú": "vas",
+          "él/ella": "va",
+          "nosotros": "vamos",
+          "vosotros": "vais",
+          "ellos/ellas": "van"
+        },
+        "example": "Voy a la escuela.",
+        "translation": "I go to school."
+      },
+      "italian": {
+        "verb": "andare",
+        "conjugation": {
+          "io": "vado",
+          "tu": "vai",
+          "lui/lei": "va",
+          "noi": "andiamo",
+          "voi": "andate",
+          "loro": "vanno"
+        },
+        "example": "Vado a scuola.",
+        "translation": "I go to school."
+      }
+    },
+    "grammar_comparison": "All highly irregular. Spanish 'ir' is the shortest infinitive. 'Vamos' is used as 'let's go' in Spanish."
+  },
+  {
+    "id": 5,
+    "level": "A1",
+    "category": "verb",
+    "topic": "can / to be able",
+    "languages": {
+      "french": {
+        "verb": "pouvoir",
+        "conjugation": {
+          "je": "peux",
+          "tu": "peux",
+          "il/elle": "peut",
+          "nous": "pouvons",
+          "vous": "pouvez",
+          "ils/elles": "peuvent"
+        },
+        "example": "Je peux t'aider.",
+        "translation": "I can help you."
+      },
+      "spanish": {
+        "verb": "poder",
+        "conjugation": {
+          "yo": "puedo",
+          "tú": "puedes",
+          "él/ella": "puede",
+          "nosotros": "podemos",
+          "vosotros": "podéis",
+          "ellos/ellas": "pueden"
+        },
+        "example": "Puedo ayudarte.",
+        "translation": "I can help you."
+      },
+      "italian": {
+        "verb": "potere",
+        "conjugation": {
+          "io": "posso",
+          "tu": "puoi",
+          "lui/lei": "può",
+          "noi": "possiamo",
+          "voi": "potete",
+          "loro": "possono"
+        },
+        "example": "Posso aiutarti.",
+        "translation": "I can help you."
+      }
+    },
+    "grammar_comparison": "All from Latin 'posse'. Modal verbs followed by infinitive in all three languages."
+  },
+  {
+    "id": 6,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to want / love",
+    "languages": {
+      "french": {
+        "verb": "vouloir",
+        "conjugation": {
+          "je": "veux",
+          "tu": "veux",
+          "il/elle": "veut",
+          "nous": "voulons",
+          "vous": "voulez",
+          "ils/elles": "veulent"
+        },
+        "example": "Je veux du café.",
+        "translation": "I want some coffee."
+      },
+      "spanish": {
+        "verb": "querer",
+        "conjugation": {
+          "yo": "quiero",
+          "tú": "quieres",
+          "él/ella": "quiere",
+          "nosotros": "queremos",
+          "vosotros": "queréis",
+          "ellos/ellas": "quieren"
+        },
+        "example": "Quiero café.",
+        "translation": "I want some coffee."
+      },
+      "italian": {
+        "verb": "volere",
+        "conjugation": {
+          "io": "voglio",
+          "tu": "vuoi",
+          "lui/lei": "vuole",
+          "noi": "vogliamo",
+          "voi": "volete",
+          "loro": "vogliono"
+        },
+        "example": "Voglio un caffè.",
+        "translation": "I want some coffee."
+      }
+    },
+    "grammar_comparison": "Spanish 'querer' also means 'to love'. French 'vouloir' and Italian 'volere' share the Latin root 'volēre'."
+  },
+  {
+    "id": 7,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to say / tell",
+    "languages": {
+      "french": {
+        "verb": "dire",
+        "conjugation": {
+          "je": "dis",
+          "tu": "dis",
+          "il/elle": "dit",
+          "nous": "disons",
+          "vous": "dites",
+          "ils/elles": "disent"
+        },
+        "example": "Je dis la vérité.",
+        "translation": "I tell the truth."
+      },
+      "spanish": {
+        "verb": "decir",
+        "conjugation": {
+          "yo": "digo",
+          "tú": "dices",
+          "él/ella": "dice",
+          "nosotros": "decimos",
+          "vosotros": "decís",
+          "ellos/ellas": "dicen"
+        },
+        "example": "Digo la verdad.",
+        "translation": "I tell the truth."
+      },
+      "italian": {
+        "verb": "dire",
+        "conjugation": {
+          "io": "dico",
+          "tu": "dici",
+          "lui/lei": "dice",
+          "noi": "diciamo",
+          "voi": "dite",
+          "loro": "dicono"
+        },
+        "example": "Dico la verità.",
+        "translation": "I tell the truth."
+      }
+    },
+    "grammar_comparison": "All from Latin 'dicere'. French and Italian share 'dire'. Spanish 'decir' keeps the Latin 'e' vowel."
+  },
+  {
+    "id": 8,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to know (a fact)",
+    "languages": {
+      "french": {
+        "verb": "savoir",
+        "conjugation": {
+          "je": "sais",
+          "tu": "sais",
+          "il/elle": "sait",
+          "nous": "savons",
+          "vous": "savez",
+          "ils/elles": "savent"
+        },
+        "example": "Je sais nager.",
+        "translation": "I know how to swim."
+      },
+      "spanish": {
+        "verb": "saber",
+        "conjugation": {
+          "yo": "sé",
+          "tú": "sabes",
+          "él/ella": "sabe",
+          "nosotros": "sabemos",
+          "vosotros": "sabéis",
+          "ellos/ellas": "saben"
+        },
+        "example": "Sé nadar.",
+        "translation": "I know how to swim."
+      },
+      "italian": {
+        "verb": "sapere",
+        "conjugation": {
+          "io": "so",
+          "tu": "sai",
+          "lui/lei": "sa",
+          "noi": "sappiamo",
+          "voi": "sapete",
+          "loro": "sanno"
+        },
+        "example": "So nuotare.",
+        "translation": "I know how to swim."
+      }
+    },
+    "grammar_comparison": "All from Latin 'sapere'. Used for knowing facts/skills. Different from connaître/conocer/conoscere (knowing people)."
+  },
+  {
+    "id": 9,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to see",
+    "languages": {
+      "french": {
+        "verb": "voir",
+        "conjugation": {
+          "je": "vois",
+          "tu": "vois",
+          "il/elle": "voit",
+          "nous": "voyons",
+          "vous": "voyez",
+          "ils/elles": "voient"
+        },
+        "example": "Je vois la mer.",
+        "translation": "I see the sea."
+      },
+      "spanish": {
+        "verb": "ver",
+        "conjugation": {
+          "yo": "veo",
+          "tú": "ves",
+          "él/ella": "ve",
+          "nosotros": "vemos",
+          "vosotros": "veis",
+          "ellos/ellas": "ven"
+        },
+        "example": "Veo el mar.",
+        "translation": "I see the sea."
+      },
+      "italian": {
+        "verb": "vedere",
+        "conjugation": {
+          "io": "vedo",
+          "tu": "vedi",
+          "lui/lei": "vede",
+          "noi": "vediamo",
+          "voi": "vedete",
+          "loro": "vedono"
+        },
+        "example": "Vedo il mare.",
+        "translation": "I see the sea."
+      }
+    },
+    "grammar_comparison": "All from Latin 'vidēre'. Spanish 'ver' is the shortest. Italian 'vedere' is closest to Latin."
+  },
+  {
+    "id": 10,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to give",
+    "languages": {
+      "french": {
+        "verb": "donner",
+        "conjugation": {
+          "je": "donne",
+          "tu": "donnes",
+          "il/elle": "donne",
+          "nous": "donnons",
+          "vous": "donnez",
+          "ils/elles": "donnent"
+        },
+        "example": "Je donne un cadeau.",
+        "translation": "I give a gift."
+      },
+      "spanish": {
+        "verb": "dar",
+        "conjugation": {
+          "yo": "doy",
+          "tú": "das",
+          "él/ella": "da",
+          "nosotros": "damos",
+          "vosotros": "dais",
+          "ellos/ellas": "dan"
+        },
+        "example": "Doy un regalo.",
+        "translation": "I give a gift."
+      },
+      "italian": {
+        "verb": "dare",
+        "conjugation": {
+          "io": "do",
+          "tu": "dai",
+          "lui/lei": "dà",
+          "noi": "diamo",
+          "voi": "date",
+          "loro": "danno"
+        },
+        "example": "Do un regalo.",
+        "translation": "I give a gift."
+      }
+    },
+    "grammar_comparison": "Spanish 'dar' and Italian 'dare' from Latin 'dare'. French 'donner' from Latin 'donare' (a different root)."
+  },
+  {
+    "id": 11,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to come",
+    "languages": {
+      "french": {
+        "verb": "venir",
+        "conjugation": {
+          "je": "viens",
+          "tu": "viens",
+          "il/elle": "vient",
+          "nous": "venons",
+          "vous": "venez",
+          "ils/elles": "viennent"
+        },
+        "example": "Je viens demain.",
+        "translation": "I come tomorrow."
+      },
+      "spanish": {
+        "verb": "venir",
+        "conjugation": {
+          "yo": "vengo",
+          "tú": "vienes",
+          "él/ella": "viene",
+          "nosotros": "venimos",
+          "vosotros": "venís",
+          "ellos/ellas": "vienen"
+        },
+        "example": "Vengo mañana.",
+        "translation": "I come tomorrow."
+      },
+      "italian": {
+        "verb": "venire",
+        "conjugation": {
+          "io": "vengo",
+          "tu": "vieni",
+          "lui/lei": "viene",
+          "noi": "veniamo",
+          "voi": "venite",
+          "loro": "vengono"
+        },
+        "example": "Vengo domani.",
+        "translation": "I come tomorrow."
+      }
+    },
+    "grammar_comparison": "All from Latin 'venire'. The infinitive is nearly identical. Spanish and Italian share 'vengo' for 1st person."
+  },
+  {
+    "id": 12,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to speak",
+    "languages": {
+      "french": {
+        "verb": "parler",
+        "conjugation": {
+          "je": "parle",
+          "tu": "parles",
+          "il/elle": "parle",
+          "nous": "parlons",
+          "vous": "parlez",
+          "ils/elles": "parlent"
+        },
+        "example": "Je parle trois langues.",
+        "translation": "I speak three languages."
+      },
+      "spanish": {
+        "verb": "hablar",
+        "conjugation": {
+          "yo": "hablo",
+          "tú": "hablas",
+          "él/ella": "habla",
+          "nosotros": "hablamos",
+          "vosotros": "habláis",
+          "ellos/ellas": "hablan"
+        },
+        "example": "Hablo tres idiomas.",
+        "translation": "I speak three languages."
+      },
+      "italian": {
+        "verb": "parlare",
+        "conjugation": {
+          "io": "parlo",
+          "tu": "parli",
+          "lui/lei": "parla",
+          "noi": "parliamo",
+          "voi": "parlate",
+          "loro": "parlano"
+        },
+        "example": "Parlo tre lingue.",
+        "translation": "I speak three languages."
+      }
+    },
+    "grammar_comparison": "All regular 1st conjugation. French 'parler' and Italian 'parlare' share root 'parl-'. Spanish 'hablar' from Latin 'fabulare'."
+  },
+  {
+    "id": 13,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to eat",
+    "languages": {
+      "french": {
+        "verb": "manger",
+        "conjugation": {
+          "je": "mange",
+          "tu": "manges",
+          "il/elle": "mange",
+          "nous": "mangeons",
+          "vous": "mangez",
+          "ils/elles": "mangent"
+        },
+        "example": "Je mange une salade.",
+        "translation": "I eat a salad."
+      },
+      "spanish": {
+        "verb": "comer",
+        "conjugation": {
+          "yo": "como",
+          "tú": "comes",
+          "él/ella": "come",
+          "nosotros": "comemos",
+          "vosotros": "coméis",
+          "ellos/ellas": "comen"
+        },
+        "example": "Como una ensalada.",
+        "translation": "I eat a salad."
+      },
+      "italian": {
+        "verb": "mangiare",
+        "conjugation": {
+          "io": "mangio",
+          "tu": "mangi",
+          "lui/lei": "mangia",
+          "noi": "mangiamo",
+          "voi": "mangiate",
+          "loro": "mangiano"
+        },
+        "example": "Mangio un'insalata.",
+        "translation": "I eat a salad."
+      }
+    },
+    "grammar_comparison": "French 'manger' and Italian 'mangiare' from Latin 'manducare'. Spanish 'comer' from Latin 'comedere'."
+  },
+  {
+    "id": 14,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to live",
+    "languages": {
+      "french": {
+        "verb": "vivre",
+        "conjugation": {
+          "je": "vis",
+          "tu": "vis",
+          "il/elle": "vit",
+          "nous": "vivons",
+          "vous": "vivez",
+          "ils/elles": "vivent"
+        },
+        "example": "Je vis en France.",
+        "translation": "I live in France."
+      },
+      "spanish": {
+        "verb": "vivir",
+        "conjugation": {
+          "yo": "vivo",
+          "tú": "vives",
+          "él/ella": "vive",
+          "nosotros": "vivimos",
+          "vosotros": "vivís",
+          "ellos/ellas": "viven"
+        },
+        "example": "Vivo en España.",
+        "translation": "I live in Spain."
+      },
+      "italian": {
+        "verb": "vivere",
+        "conjugation": {
+          "io": "vivo",
+          "tu": "vivi",
+          "lui/lei": "vive",
+          "noi": "viviamo",
+          "voi": "vivete",
+          "loro": "vivono"
+        },
+        "example": "Vivo in Italia.",
+        "translation": "I live in Italy."
+      }
+    },
+    "grammar_comparison": "All from Latin 'vivere'. Spanish 'vivir' is regular -ir. French 'vivre' is irregular. Italian 'vivere' has a stem change."
+  },
+  {
+    "id": 15,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to leave / go out",
+    "languages": {
+      "french": {
+        "verb": "sortir",
+        "conjugation": {
+          "je": "sors",
+          "tu": "sors",
+          "il/elle": "sort",
+          "nous": "sortons",
+          "vous": "sortez",
+          "ils/elles": "sortent"
+        },
+        "example": "Je sors ce soir.",
+        "translation": "I go out tonight."
+      },
+      "spanish": {
+        "verb": "salir",
+        "conjugation": {
+          "yo": "salgo",
+          "tú": "sales",
+          "él/ella": "sale",
+          "nosotros": "salimos",
+          "vosotros": "salís",
+          "ellos/ellas": "salen"
+        },
+        "example": "Salgo esta noche.",
+        "translation": "I go out tonight."
+      },
+      "italian": {
+        "verb": "uscire",
+        "conjugation": {
+          "io": "esco",
+          "tu": "esci",
+          "lui/lei": "esce",
+          "noi": "usciamo",
+          "voi": "uscite",
+          "loro": "escono"
+        },
+        "example": "Esco stasera.",
+        "translation": "I go out tonight."
+      }
+    },
+    "grammar_comparison": "Three different roots. French 'sortir', Spanish 'salir', Italian 'uscire'. All irregular in present tense."
+  },
+  {
+    "id": 16,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to sleep",
+    "languages": {
+      "french": {
+        "verb": "dormir",
+        "conjugation": {
+          "je": "dors",
+          "tu": "dors",
+          "il/elle": "dort",
+          "nous": "dormons",
+          "vous": "dormez",
+          "ils/elles": "dorment"
+        },
+        "example": "Je dors huit heures.",
+        "translation": "I sleep eight hours."
+      },
+      "spanish": {
+        "verb": "dormir",
+        "conjugation": {
+          "yo": "duermo",
+          "tú": "duermes",
+          "él/ella": "duerme",
+          "nosotros": "dormimos",
+          "vosotros": "dormís",
+          "ellos/ellas": "duermen"
+        },
+        "example": "Duermo ocho horas.",
+        "translation": "I sleep eight hours."
+      },
+      "italian": {
+        "verb": "dormire",
+        "conjugation": {
+          "io": "dormo",
+          "tu": "dormi",
+          "lui/lei": "dorme",
+          "noi": "dormiamo",
+          "voi": "dormite",
+          "loro": "dormono"
+        },
+        "example": "Dormo otto ore.",
+        "translation": "I sleep eight hours."
+      }
+    },
+    "grammar_comparison": "All from Latin 'dormire'. Spanish has o→ue stem change (duermo). French and Italian are regular in present."
+  },
+  {
+    "id": 17,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to think",
+    "languages": {
+      "french": {
+        "verb": "penser",
+        "conjugation": {
+          "je": "pense",
+          "tu": "penses",
+          "il/elle": "pense",
+          "nous": "pensons",
+          "vous": "pensez",
+          "ils/elles": "pensent"
+        },
+        "example": "Je pense à toi.",
+        "translation": "I think of you."
+      },
+      "spanish": {
+        "verb": "pensar",
+        "conjugation": {
+          "yo": "pienso",
+          "tú": "piensas",
+          "él/ella": "piensa",
+          "nosotros": "pensamos",
+          "vosotros": "pensáis",
+          "ellos/ellas": "piensan"
+        },
+        "example": "Pienso en ti.",
+        "translation": "I think of you."
+      },
+      "italian": {
+        "verb": "pensare",
+        "conjugation": {
+          "io": "penso",
+          "tu": "pensi",
+          "lui/lei": "pensa",
+          "noi": "pensiamo",
+          "voi": "pensate",
+          "loro": "pensano"
+        },
+        "example": "Penso a te.",
+        "translation": "I think of you."
+      }
+    },
+    "grammar_comparison": "All from Latin 'pensare'. Spanish has e→ie stem change. French and Italian are regular. Prepositions differ: à/en/a."
+  },
+  {
+    "id": 18,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to drink",
+    "languages": {
+      "french": {
+        "verb": "boire",
+        "conjugation": {
+          "je": "bois",
+          "tu": "bois",
+          "il/elle": "boit",
+          "nous": "buvons",
+          "vous": "buvez",
+          "ils/elles": "boivent"
+        },
+        "example": "Je bois de l'eau.",
+        "translation": "I drink water."
+      },
+      "spanish": {
+        "verb": "beber",
+        "conjugation": {
+          "yo": "bebo",
+          "tú": "bebes",
+          "él/ella": "bebe",
+          "nosotros": "bebemos",
+          "vosotros": "bebéis",
+          "ellos/ellas": "beben"
+        },
+        "example": "Bebo agua.",
+        "translation": "I drink water."
+      },
+      "italian": {
+        "verb": "bere",
+        "conjugation": {
+          "io": "bevo",
+          "tu": "bevi",
+          "lui/lei": "beve",
+          "noi": "beviamo",
+          "voi": "bevete",
+          "loro": "bevono"
+        },
+        "example": "Bevo acqua.",
+        "translation": "I drink water."
+      }
+    },
+    "grammar_comparison": "All from Latin 'bibere'. Spanish 'beber' is regular. French 'boire' is very irregular. Italian 'bere' has stem change (bev-)."
+  },
+  {
+    "id": 19,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to write",
+    "languages": {
+      "french": {
+        "verb": "écrire",
+        "conjugation": {
+          "je": "écris",
+          "tu": "écris",
+          "il/elle": "écrit",
+          "nous": "écrivons",
+          "vous": "écrivez",
+          "ils/elles": "écrivent"
+        },
+        "example": "J'écris une lettre.",
+        "translation": "I write a letter."
+      },
+      "spanish": {
+        "verb": "escribir",
+        "conjugation": {
+          "yo": "escribo",
+          "tú": "escribes",
+          "él/ella": "escribe",
+          "nosotros": "escribimos",
+          "vosotros": "escribís",
+          "ellos/ellas": "escriben"
+        },
+        "example": "Escribo una carta.",
+        "translation": "I write a letter."
+      },
+      "italian": {
+        "verb": "scrivere",
+        "conjugation": {
+          "io": "scrivo",
+          "tu": "scrivi",
+          "lui/lei": "scrive",
+          "noi": "scriviamo",
+          "voi": "scrivete",
+          "loro": "scrivono"
+        },
+        "example": "Scrivo una lettera.",
+        "translation": "I write a letter."
+      }
+    },
+    "grammar_comparison": "All from Latin 'scribere'. Spanish adds 'e-' prefix. Italian 'scrivere' closest to Latin. French 'écrire' changes the stem."
+  },
+  {
+    "id": 20,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to read",
+    "languages": {
+      "french": {
+        "verb": "lire",
+        "conjugation": {
+          "je": "lis",
+          "tu": "lis",
+          "il/elle": "lit",
+          "nous": "lisons",
+          "vous": "lisez",
+          "ils/elles": "lisent"
+        },
+        "example": "Je lis un livre.",
+        "translation": "I read a book."
+      },
+      "spanish": {
+        "verb": "leer",
+        "conjugation": {
+          "yo": "leo",
+          "tú": "lees",
+          "él/ella": "lee",
+          "nosotros": "leemos",
+          "vosotros": "leéis",
+          "ellos/ellas": "leen"
+        },
+        "example": "Leo un libro.",
+        "translation": "I read a book."
+      },
+      "italian": {
+        "verb": "leggere",
+        "conjugation": {
+          "io": "leggo",
+          "tu": "leggi",
+          "lui/lei": "legge",
+          "noi": "leggiamo",
+          "voi": "leggete",
+          "loro": "leggono"
+        },
+        "example": "Leggo un libro.",
+        "translation": "I read a book."
+      }
+    },
+    "grammar_comparison": "All from Latin 'legere'. Italian 'leggere' doubles the 'g'. Spanish 'leer' is one of the shortest -er verbs."
+  },
+  {
+    "id": 21,
+    "level": "A1",
+    "category": "noun",
+    "topic": "house / home",
+    "languages": {
+      "french": {
+        "word": "maison",
+        "gender": "f.",
+        "plural": "maisons",
+        "example": "Ma maison est grande.",
+        "translation": "My house is big."
+      },
+      "spanish": {
+        "word": "casa",
+        "gender": "f.",
+        "plural": "casas",
+        "example": "Mi casa es grande.",
+        "translation": "My house is big."
+      },
+      "italian": {
+        "word": "casa",
+        "gender": "f.",
+        "plural": "case",
+        "example": "La mia casa è grande.",
+        "translation": "My house is big."
+      }
+    },
+    "grammar_comparison": "Spanish and Italian share 'casa' from Latin. French 'maison' from Latin 'mansio' (dwelling). All feminine."
+  },
+  {
+    "id": 22,
+    "level": "A1",
+    "category": "noun",
+    "topic": "man",
+    "languages": {
+      "french": {
+        "word": "homme",
+        "gender": "m.",
+        "plural": "hommes",
+        "example": "L'homme marche.",
+        "translation": "The man walks."
+      },
+      "spanish": {
+        "word": "hombre",
+        "gender": "m.",
+        "plural": "hombres",
+        "example": "El hombre camina.",
+        "translation": "The man walks."
+      },
+      "italian": {
+        "word": "uomo",
+        "gender": "m.",
+        "plural": "uomini",
+        "example": "L'uomo cammina.",
+        "translation": "The man walks."
+      }
+    },
+    "grammar_comparison": "All from Latin 'homo'. Italian 'uomo→uomini' has an irregular plural. French drops the 'h' in pronunciation."
+  },
+  {
+    "id": 23,
+    "level": "A1",
+    "category": "noun",
+    "topic": "woman",
+    "languages": {
+      "french": {
+        "word": "femme",
+        "gender": "f.",
+        "plural": "femmes",
+        "example": "La femme parle.",
+        "translation": "The woman speaks."
+      },
+      "spanish": {
+        "word": "mujer",
+        "gender": "f.",
+        "plural": "mujeres",
+        "example": "La mujer habla.",
+        "translation": "The woman speaks."
+      },
+      "italian": {
+        "word": "donna",
+        "gender": "f.",
+        "plural": "donne",
+        "example": "La donna parla.",
+        "translation": "The woman speaks."
+      }
+    },
+    "grammar_comparison": "Three different Latin roots: French 'femme' (femina), Spanish 'mujer' (mulier), Italian 'donna' (domina = lady)."
+  },
+  {
+    "id": 24,
+    "level": "A1",
+    "category": "noun",
+    "topic": "time / weather",
+    "languages": {
+      "french": {
+        "word": "temps",
+        "gender": "m.",
+        "plural": "temps",
+        "example": "Le temps passe vite.",
+        "translation": "Time passes quickly."
+      },
+      "spanish": {
+        "word": "tiempo",
+        "gender": "m.",
+        "plural": "tiempos",
+        "example": "El tiempo pasa rápido.",
+        "translation": "Time passes quickly."
+      },
+      "italian": {
+        "word": "tempo",
+        "gender": "m.",
+        "plural": "tempi",
+        "example": "Il tempo passa veloce.",
+        "translation": "Time passes quickly."
+      }
+    },
+    "grammar_comparison": "All from Latin 'tempus'. All mean both 'time' and 'weather'. French 'temps' is invariable in plural."
+  },
+  {
+    "id": 25,
+    "level": "A1",
+    "category": "noun",
+    "topic": "life",
+    "languages": {
+      "french": {
+        "word": "vie",
+        "gender": "f.",
+        "plural": "vies",
+        "example": "La vie est belle.",
+        "translation": "Life is beautiful."
+      },
+      "spanish": {
+        "word": "vida",
+        "gender": "f.",
+        "plural": "vidas",
+        "example": "La vida es bella.",
+        "translation": "Life is beautiful."
+      },
+      "italian": {
+        "word": "vita",
+        "gender": "f.",
+        "plural": "vite",
+        "example": "La vita è bella.",
+        "translation": "Life is beautiful."
+      }
+    },
+    "grammar_comparison": "All from Latin 'vita'. The famous Italian film 'La vita è bella' demonstrates this word perfectly."
+  },
+  {
+    "id": 26,
+    "level": "A1",
+    "category": "noun",
+    "topic": "world",
+    "languages": {
+      "french": {
+        "word": "monde",
+        "gender": "m.",
+        "plural": "mondes",
+        "example": "Le monde est grand.",
+        "translation": "The world is big."
+      },
+      "spanish": {
+        "word": "mundo",
+        "gender": "m.",
+        "plural": "mundos",
+        "example": "El mundo es grande.",
+        "translation": "The world is big."
+      },
+      "italian": {
+        "word": "mondo",
+        "gender": "m.",
+        "plural": "mondi",
+        "example": "Il mondo è grande.",
+        "translation": "The world is big."
+      }
+    },
+    "grammar_comparison": "All from Latin 'mundus'. Very similar across all three: monde/mundo/mondo. All masculine."
+  },
+  {
+    "id": 27,
+    "level": "A1",
+    "category": "noun",
+    "topic": "money",
+    "languages": {
+      "french": {
+        "word": "argent",
+        "gender": "m.",
+        "plural": "—",
+        "example": "J'ai besoin d'argent.",
+        "translation": "I need money."
+      },
+      "spanish": {
+        "word": "dinero",
+        "gender": "m.",
+        "plural": "—",
+        "example": "Necesito dinero.",
+        "translation": "I need money."
+      },
+      "italian": {
+        "word": "denaro",
+        "gender": "m.",
+        "plural": "—",
+        "example": "Ho bisogno di denaro.",
+        "translation": "I need money."
+      }
+    },
+    "grammar_comparison": "Spanish 'dinero' and Italian 'denaro' from Latin 'denarius' (a coin). French 'argent' means 'silver'."
+  },
+  {
+    "id": 28,
+    "level": "A1",
+    "category": "noun",
+    "topic": "work / job",
+    "languages": {
+      "french": {
+        "word": "travail",
+        "gender": "m.",
+        "plural": "travaux",
+        "example": "J'aime mon travail.",
+        "translation": "I like my job."
+      },
+      "spanish": {
+        "word": "trabajo",
+        "gender": "m.",
+        "plural": "trabajos",
+        "example": "Me gusta mi trabajo.",
+        "translation": "I like my job."
+      },
+      "italian": {
+        "word": "lavoro",
+        "gender": "m.",
+        "plural": "lavori",
+        "example": "Mi piace il mio lavoro.",
+        "translation": "I like my job."
+      }
+    },
+    "grammar_comparison": "French 'travail' and Spanish 'trabajo' share Latin root 'tripalium'. Italian 'lavoro' from Latin 'labor'."
+  },
+  {
+    "id": 29,
+    "level": "A1",
+    "category": "noun",
+    "topic": "water",
+    "languages": {
+      "french": {
+        "word": "eau",
+        "gender": "f.",
+        "plural": "eaux",
+        "example": "L'eau est froide.",
+        "translation": "The water is cold."
+      },
+      "spanish": {
+        "word": "agua",
+        "gender": "f.",
+        "plural": "aguas",
+        "example": "El agua está fría.",
+        "translation": "The water is cold."
+      },
+      "italian": {
+        "word": "acqua",
+        "gender": "f.",
+        "plural": "acque",
+        "example": "L'acqua è fredda.",
+        "translation": "The water is cold."
+      }
+    },
+    "grammar_comparison": "All from Latin 'aqua'. Spanish uses 'el agua' (masculine article) with feminine noun to avoid 'la a-' collision."
+  },
+  {
+    "id": 30,
+    "level": "A1",
+    "category": "noun",
+    "topic": "friend",
+    "languages": {
+      "french": {
+        "word": "ami / amie",
+        "gender": "m./f.",
+        "plural": "amis / amies",
+        "example": "C'est mon meilleur ami.",
+        "translation": "He is my best friend."
+      },
+      "spanish": {
+        "word": "amigo / amiga",
+        "gender": "m./f.",
+        "plural": "amigos / amigas",
+        "example": "Es mi mejor amigo.",
+        "translation": "He is my best friend."
+      },
+      "italian": {
+        "word": "amico / amica",
+        "gender": "m./f.",
+        "plural": "amici / amiche",
+        "example": "È il mio migliore amico.",
+        "translation": "He is my best friend."
+      }
+    },
+    "grammar_comparison": "All from Latin 'amicus'. All have feminine forms. Italian plural 'amici/amiche' has a spelling change for pronunciation."
+  },
+  {
+    "id": 31,
+    "level": "A1",
+    "category": "noun",
+    "topic": "city",
+    "languages": {
+      "french": {
+        "word": "ville",
+        "gender": "f.",
+        "plural": "villes",
+        "example": "Paris est une belle ville.",
+        "translation": "Paris is a beautiful city."
+      },
+      "spanish": {
+        "word": "ciudad",
+        "gender": "f.",
+        "plural": "ciudades",
+        "example": "Madrid es una ciudad bonita.",
+        "translation": "Madrid is a beautiful city."
+      },
+      "italian": {
+        "word": "città",
+        "gender": "f.",
+        "plural": "città",
+        "example": "Roma è una bella città.",
+        "translation": "Rome is a beautiful city."
+      }
+    },
+    "grammar_comparison": "Spanish 'ciudad' and Italian 'città' from Latin 'civitas'. French 'ville' from Latin 'villa'. Italian 'città' is invariable."
+  },
+  {
+    "id": 32,
+    "level": "A1",
+    "category": "noun",
+    "topic": "night",
+    "languages": {
+      "french": {
+        "word": "nuit",
+        "gender": "f.",
+        "plural": "nuits",
+        "example": "Bonne nuit!",
+        "translation": "Good night!"
+      },
+      "spanish": {
+        "word": "noche",
+        "gender": "f.",
+        "plural": "noches",
+        "example": "¡Buenas noches!",
+        "translation": "Good night!"
+      },
+      "italian": {
+        "word": "notte",
+        "gender": "f.",
+        "plural": "notti",
+        "example": "Buona notte!",
+        "translation": "Good night!"
+      }
+    },
+    "grammar_comparison": "All from Latin 'nox/noctem'. Spanish and Italian use 'buenas noches / buona notte' as greeting. French says 'bonne nuit'."
+  },
+  {
+    "id": 33,
+    "level": "A1",
+    "category": "noun",
+    "topic": "name",
+    "languages": {
+      "french": {
+        "word": "nom",
+        "gender": "m.",
+        "plural": "noms",
+        "example": "Quel est ton nom?",
+        "translation": "What is your name?"
+      },
+      "spanish": {
+        "word": "nombre",
+        "gender": "m.",
+        "plural": "nombres",
+        "example": "¿Cuál es tu nombre?",
+        "translation": "What is your name?"
+      },
+      "italian": {
+        "word": "nome",
+        "gender": "m.",
+        "plural": "nomi",
+        "example": "Qual è il tuo nome?",
+        "translation": "What is your name?"
+      }
+    },
+    "grammar_comparison": "All from Latin 'nomen'. Very similar: nom/nombre/nome. The question structure is parallel in all three."
+  },
+  {
+    "id": 34,
+    "level": "A1",
+    "category": "noun",
+    "topic": "food / meal",
+    "languages": {
+      "french": {
+        "word": "nourriture",
+        "gender": "f.",
+        "plural": "—",
+        "example": "La nourriture est délicieuse.",
+        "translation": "The food is delicious."
+      },
+      "spanish": {
+        "word": "comida",
+        "gender": "f.",
+        "plural": "comidas",
+        "example": "La comida es deliciosa.",
+        "translation": "The food is delicious."
+      },
+      "italian": {
+        "word": "cibo",
+        "gender": "m.",
+        "plural": "cibi",
+        "example": "Il cibo è delizioso.",
+        "translation": "The food is delicious."
+      }
+    },
+    "grammar_comparison": "Three different roots. Spanish 'comida' from 'comer'. French 'nourriture' from 'nourrir'. Italian 'cibo' from Latin 'cibus'."
+  },
+  {
+    "id": 35,
+    "level": "A1",
+    "category": "noun",
+    "topic": "school",
+    "languages": {
+      "french": {
+        "word": "école",
+        "gender": "f.",
+        "plural": "écoles",
+        "example": "Je vais à l'école.",
+        "translation": "I go to school."
+      },
+      "spanish": {
+        "word": "escuela",
+        "gender": "f.",
+        "plural": "escuelas",
+        "example": "Voy a la escuela.",
+        "translation": "I go to school."
+      },
+      "italian": {
+        "word": "scuola",
+        "gender": "f.",
+        "plural": "scuole",
+        "example": "Vado a scuola.",
+        "translation": "I go to school."
+      }
+    },
+    "grammar_comparison": "All from Latin 'schola' (from Greek). Very recognizable across all three: école/escuela/scuola."
+  },
+  {
+    "id": 36,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "good",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "good": {
+            "masculine_singular": "bon",
+            "feminine_singular": "bonne",
+            "masculine_plural": "bons",
+            "feminine_plural": "bonnes"
+          }
+        },
+        "example": "C'est un bon jour.",
+        "translation": "It's a good day."
+      },
+      "spanish": {
+        "adjectives": {
+          "good": {
+            "masculine_singular": "bueno",
+            "feminine_singular": "buena",
+            "masculine_plural": "buenos",
+            "feminine_plural": "buenas"
+          }
+        },
+        "example": "Es un buen día.",
+        "translation": "It's a good day."
+      },
+      "italian": {
+        "adjectives": {
+          "good": {
+            "masculine_singular": "buono",
+            "feminine_singular": "buona",
+            "masculine_plural": "buoni",
+            "feminine_plural": "buone"
+          }
+        },
+        "example": "È un buon giorno.",
+        "translation": "It's a good day."
+      }
+    },
+    "grammar_comparison": "All from Latin 'bonus'. Spanish 'bueno' shortens to 'buen' before masc. nouns. Italian 'buono' shortens to 'buon'."
+  },
+  {
+    "id": 37,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "big / great",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "big": {
+            "masculine_singular": "grand",
+            "feminine_singular": "grande",
+            "masculine_plural": "grands",
+            "feminine_plural": "grandes"
+          }
+        },
+        "example": "C'est un grand pays.",
+        "translation": "It's a big country."
+      },
+      "spanish": {
+        "adjectives": {
+          "big": {
+            "masculine_singular": "grande",
+            "feminine_singular": "grande",
+            "masculine_plural": "grandes",
+            "feminine_plural": "grandes"
+          }
+        },
+        "example": "Es un gran país.",
+        "translation": "It's a big country."
+      },
+      "italian": {
+        "adjectives": {
+          "big": {
+            "masculine_singular": "grande",
+            "feminine_singular": "grande",
+            "masculine_plural": "grandi",
+            "feminine_plural": "grandi"
+          }
+        },
+        "example": "È un grande paese.",
+        "translation": "It's a big country."
+      }
+    },
+    "grammar_comparison": "'Grande' is shared across all three. Spanish shortens to 'gran' before any singular noun. Italian keeps 'grande'."
+  },
+  {
+    "id": 38,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "new",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "new": {
+            "masculine_singular": "nouveau",
+            "feminine_singular": "nouvelle",
+            "masculine_plural": "nouveaux",
+            "feminine_plural": "nouvelles"
+          }
+        },
+        "example": "J'ai une nouvelle voiture.",
+        "translation": "I have a new car."
+      },
+      "spanish": {
+        "adjectives": {
+          "new": {
+            "masculine_singular": "nuevo",
+            "feminine_singular": "nueva",
+            "masculine_plural": "nuevos",
+            "feminine_plural": "nuevas"
+          }
+        },
+        "example": "Tengo un coche nuevo.",
+        "translation": "I have a new car."
+      },
+      "italian": {
+        "adjectives": {
+          "new": {
+            "masculine_singular": "nuovo",
+            "feminine_singular": "nuova",
+            "masculine_plural": "nuovi",
+            "feminine_plural": "nuove"
+          }
+        },
+        "example": "Ho una macchina nuova.",
+        "translation": "I have a new car."
+      }
+    },
+    "grammar_comparison": "All from Latin 'novus'. French has special form 'nouvel' before masculine vowel. Position differs: French before, Spanish after."
+  },
+  {
+    "id": 39,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "happy",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "happy": {
+            "masculine_singular": "heureux",
+            "feminine_singular": "heureuse",
+            "masculine_plural": "heureux",
+            "feminine_plural": "heureuses"
+          }
+        },
+        "example": "Je suis heureux.",
+        "translation": "I am happy."
+      },
+      "spanish": {
+        "adjectives": {
+          "happy": {
+            "masculine_singular": "feliz",
+            "feminine_singular": "feliz",
+            "masculine_plural": "felices",
+            "feminine_plural": "felices"
+          }
+        },
+        "example": "Soy feliz.",
+        "translation": "I am happy."
+      },
+      "italian": {
+        "adjectives": {
+          "happy": {
+            "masculine_singular": "felice",
+            "feminine_singular": "felice",
+            "masculine_plural": "felici",
+            "feminine_plural": "felici"
+          }
+        },
+        "example": "Sono felice.",
+        "translation": "I am happy."
+      }
+    },
+    "grammar_comparison": "Spanish 'feliz' and Italian 'felice' from Latin 'felix'. French 'heureux' has a different Germanic origin."
+  },
+  {
+    "id": 40,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "easy",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "easy": {
+            "masculine_singular": "facile",
+            "feminine_singular": "facile",
+            "masculine_plural": "faciles",
+            "feminine_plural": "faciles"
+          }
+        },
+        "example": "C'est facile!",
+        "translation": "It's easy!"
+      },
+      "spanish": {
+        "adjectives": {
+          "easy": {
+            "masculine_singular": "fácil",
+            "feminine_singular": "fácil",
+            "masculine_plural": "fáciles",
+            "feminine_plural": "fáciles"
+          }
+        },
+        "example": "¡Es fácil!",
+        "translation": "It's easy!"
+      },
+      "italian": {
+        "adjectives": {
+          "easy": {
+            "masculine_singular": "facile",
+            "feminine_singular": "facile",
+            "masculine_plural": "facili",
+            "feminine_plural": "facili"
+          }
+        },
+        "example": "È facile!",
+        "translation": "It's easy!"
+      }
+    },
+    "grammar_comparison": "All from Latin 'facilis'. Nearly identical across all three! Invariable for gender in all languages."
+  },
+  {
+    "id": 41,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "difficult",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "difficult": {
+            "masculine_singular": "difficile",
+            "feminine_singular": "difficile",
+            "masculine_plural": "difficiles",
+            "feminine_plural": "difficiles"
+          }
+        },
+        "example": "C'est difficile.",
+        "translation": "It's difficult."
+      },
+      "spanish": {
+        "adjectives": {
+          "difficult": {
+            "masculine_singular": "difícil",
+            "feminine_singular": "difícil",
+            "masculine_plural": "difíciles",
+            "feminine_plural": "difíciles"
+          }
+        },
+        "example": "Es difícil.",
+        "translation": "It's difficult."
+      },
+      "italian": {
+        "adjectives": {
+          "difficult": {
+            "masculine_singular": "difficile",
+            "feminine_singular": "difficile",
+            "masculine_plural": "difficili",
+            "feminine_plural": "difficili"
+          }
+        },
+        "example": "È difficile.",
+        "translation": "It's difficult."
+      }
+    },
+    "grammar_comparison": "All from Latin 'difficilis'. Like 'facile/fácil', these are nearly identical and gender-invariable."
+  },
+  {
+    "id": 42,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "fast",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "fast": {
+            "masculine_singular": "rapide",
+            "feminine_singular": "rapide",
+            "masculine_plural": "rapides",
+            "feminine_plural": "rapides"
+          }
+        },
+        "example": "Le train est rapide.",
+        "translation": "The train is fast."
+      },
+      "spanish": {
+        "adjectives": {
+          "fast": {
+            "masculine_singular": "rápido",
+            "feminine_singular": "rápida",
+            "masculine_plural": "rápidos",
+            "feminine_plural": "rápidas"
+          }
+        },
+        "example": "El tren es rápido.",
+        "translation": "The train is fast."
+      },
+      "italian": {
+        "adjectives": {
+          "fast": {
+            "masculine_singular": "rapido",
+            "feminine_singular": "rapida",
+            "masculine_plural": "rapidi",
+            "feminine_plural": "rapide"
+          }
+        },
+        "example": "Il treno è rapido.",
+        "translation": "The train is fast."
+      }
+    },
+    "grammar_comparison": "All from Latin 'rapidus'. French 'rapide' is invariable for gender. Spanish and Italian have full four forms."
+  },
+  {
+    "id": 43,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "strong",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "strong": {
+            "masculine_singular": "fort",
+            "feminine_singular": "forte",
+            "masculine_plural": "forts",
+            "feminine_plural": "fortes"
+          }
+        },
+        "example": "Il est très fort.",
+        "translation": "He is very strong."
+      },
+      "spanish": {
+        "adjectives": {
+          "strong": {
+            "masculine_singular": "fuerte",
+            "feminine_singular": "fuerte",
+            "masculine_plural": "fuertes",
+            "feminine_plural": "fuertes"
+          }
+        },
+        "example": "Es muy fuerte.",
+        "translation": "He is very strong."
+      },
+      "italian": {
+        "adjectives": {
+          "strong": {
+            "masculine_singular": "forte",
+            "feminine_singular": "forte",
+            "masculine_plural": "forti",
+            "feminine_plural": "forti"
+          }
+        },
+        "example": "È molto forte.",
+        "translation": "He is very strong."
+      }
+    },
+    "grammar_comparison": "All from Latin 'fortis'. Spanish 'fuerte' has a diphthong (o→ue). French 'fort' and Italian 'forte' stay closer to Latin."
+  },
+  {
+    "id": 44,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "beautiful / pretty",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "pretty": {
+            "masculine_singular": "joli",
+            "feminine_singular": "jolie",
+            "masculine_plural": "jolis",
+            "feminine_plural": "jolies"
+          }
+        },
+        "example": "C'est une jolie fleur.",
+        "translation": "It's a pretty flower."
+      },
+      "spanish": {
+        "adjectives": {
+          "pretty": {
+            "masculine_singular": "bonito",
+            "feminine_singular": "bonita",
+            "masculine_plural": "bonitos",
+            "feminine_plural": "bonitas"
+          }
+        },
+        "example": "Es una flor bonita.",
+        "translation": "It's a pretty flower."
+      },
+      "italian": {
+        "adjectives": {
+          "pretty": {
+            "masculine_singular": "bello",
+            "feminine_singular": "bella",
+            "masculine_plural": "belli",
+            "feminine_plural": "belle"
+          }
+        },
+        "example": "È un bel fiore.",
+        "translation": "It's a pretty flower."
+      }
+    },
+    "grammar_comparison": "Three different roots: French 'joli' (Germanic), Spanish 'bonito' (Latin 'bonus'), Italian 'bello' (Latin 'bellus')."
+  },
+  {
+    "id": 45,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "bad",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "bad": {
+            "masculine_singular": "mauvais",
+            "feminine_singular": "mauvaise",
+            "masculine_plural": "mauvais",
+            "feminine_plural": "mauvaises"
+          }
+        },
+        "example": "C'est une mauvaise idée.",
+        "translation": "It's a bad idea."
+      },
+      "spanish": {
+        "adjectives": {
+          "bad": {
+            "masculine_singular": "malo",
+            "feminine_singular": "mala",
+            "masculine_plural": "malos",
+            "feminine_plural": "malas"
+          }
+        },
+        "example": "Es una mala idea.",
+        "translation": "It's a bad idea."
+      },
+      "italian": {
+        "adjectives": {
+          "bad": {
+            "masculine_singular": "cattivo",
+            "feminine_singular": "cattiva",
+            "masculine_plural": "cattivi",
+            "feminine_plural": "cattive"
+          }
+        },
+        "example": "È una cattiva idea.",
+        "translation": "It's a bad idea."
+      }
+    },
+    "grammar_comparison": "Three different roots: French 'mauvais', Spanish 'malo' (Latin 'malus'), Italian 'cattivo' (Latin 'captivus')."
+  },
+  {
+    "id": 46,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "hello",
+    "languages": {
+      "french": {
+        "phrase": "Bonjour / Salut",
+        "formal": "Bonjour",
+        "informal": "Salut",
+        "example": "Bonjour, comment allez-vous?",
+        "translation": "Hello, how are you?"
+      },
+      "spanish": {
+        "phrase": "Hola",
+        "formal": "Hola",
+        "informal": "Hola",
+        "example": "Hola, ¿cómo estás?",
+        "translation": "Hello, how are you?"
+      },
+      "italian": {
+        "phrase": "Ciao / Buongiorno",
+        "formal": "Buongiorno",
+        "informal": "Ciao",
+        "example": "Ciao, come stai?",
+        "translation": "Hello, how are you?"
+      }
+    },
+    "grammar_comparison": "French distinguishes formal (Bonjour) from casual (Salut). Italian 'Ciao' is casual; 'Buongiorno' is formal. Spanish 'Hola' works for all."
+  },
+  {
+    "id": 47,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "thank you",
+    "languages": {
+      "french": {
+        "phrase": "Merci",
+        "formal": "Merci beaucoup",
+        "informal": "Merci",
+        "example": "Merci beaucoup pour votre aide.",
+        "translation": "Thank you very much for your help."
+      },
+      "spanish": {
+        "phrase": "Gracias",
+        "formal": "Muchas gracias",
+        "informal": "Gracias",
+        "example": "Muchas gracias por tu ayuda.",
+        "translation": "Thank you very much for your help."
+      },
+      "italian": {
+        "phrase": "Grazie",
+        "formal": "Grazie mille",
+        "informal": "Grazie",
+        "example": "Grazie mille per il tuo aiuto.",
+        "translation": "Thank you very much for your help."
+      }
+    },
+    "grammar_comparison": "Spanish 'gracias' and Italian 'grazie' are nearly identical from Latin 'gratia'. French 'merci' from Latin 'merces' (reward)."
+  },
+  {
+    "id": 48,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "please",
+    "languages": {
+      "french": {
+        "phrase": "S'il vous plaît",
+        "formal": "S'il vous plaît",
+        "informal": "S'il te plaît",
+        "example": "Un café, s'il vous plaît.",
+        "translation": "A coffee, please."
+      },
+      "spanish": {
+        "phrase": "Por favor",
+        "formal": "Por favor",
+        "informal": "Por favor",
+        "example": "Un café, por favor.",
+        "translation": "A coffee, please."
+      },
+      "italian": {
+        "phrase": "Per favore",
+        "formal": "Per favore / Per piacere",
+        "informal": "Per favore",
+        "example": "Un caffè, per favore.",
+        "translation": "A coffee, please."
+      }
+    },
+    "grammar_comparison": "Spanish 'por favor' and Italian 'per favore' are nearly identical (for + favor). French 's'il vous plaît' = 'if it pleases you'."
+  },
+  {
+    "id": 49,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "goodbye",
+    "languages": {
+      "french": {
+        "phrase": "Au revoir",
+        "formal": "Au revoir",
+        "informal": "Salut / À bientôt",
+        "example": "Au revoir, à demain!",
+        "translation": "Goodbye, see you tomorrow!"
+      },
+      "spanish": {
+        "phrase": "Adiós",
+        "formal": "Adiós",
+        "informal": "Hasta luego / Chao",
+        "example": "Adiós, ¡hasta mañana!",
+        "translation": "Goodbye, see you tomorrow!"
+      },
+      "italian": {
+        "phrase": "Arrivederci",
+        "formal": "Arrivederci",
+        "informal": "Ciao",
+        "example": "Arrivederci, a domani!",
+        "translation": "Goodbye, see you tomorrow!"
+      }
+    },
+    "grammar_comparison": "Spanish 'adiós' = 'to God'. French 'au revoir' = 'until seeing again'. Italian 'arrivederci' = 'until we see each other'."
+  },
+  {
+    "id": 50,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "I'm sorry",
+    "languages": {
+      "french": {
+        "phrase": "Je suis désolé(e)",
+        "formal": "Je suis désolé(e)",
+        "informal": "Désolé(e) / Pardon",
+        "example": "Je suis désolé, je suis en retard.",
+        "translation": "I'm sorry, I'm late."
+      },
+      "spanish": {
+        "phrase": "Lo siento",
+        "formal": "Lo siento mucho",
+        "informal": "Perdón",
+        "example": "Lo siento, llego tarde.",
+        "translation": "I'm sorry, I'm late."
+      },
+      "italian": {
+        "phrase": "Mi dispiace",
+        "formal": "Mi dispiace molto",
+        "informal": "Scusa / Scusi",
+        "example": "Mi dispiace, sono in ritardo.",
+        "translation": "I'm sorry, I'm late."
+      }
+    },
+    "grammar_comparison": "Spanish 'lo siento' = 'I feel it'. Italian 'mi dispiace' = 'it displeases me'. French 'désolé' = 'desolated'. Different emotional angles!"
+  },
+  {
+    "id": 51,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to buy",
+    "languages": {
+      "french": {
+        "verb": "acheter",
+        "conjugation": {
+          "je": "achète",
+          "tu": "achètes",
+          "il/elle": "achète",
+          "nous": "achetons",
+          "vous": "achetez",
+          "ils/elles": "achètent"
+        },
+        "example": "J'achète du pain.",
+        "translation": "I buy bread."
+      },
+      "spanish": {
+        "verb": "comprar",
+        "conjugation": {
+          "yo": "compro",
+          "tú": "compras",
+          "él/ella": "compra",
+          "nosotros": "compramos",
+          "vosotros": "compráis",
+          "ellos/ellas": "compran"
+        },
+        "example": "Compro pan.",
+        "translation": "I buy bread."
+      },
+      "italian": {
+        "verb": "comprare",
+        "conjugation": {
+          "io": "compro",
+          "tu": "compri",
+          "lui/lei": "compra",
+          "noi": "compriamo",
+          "voi": "comprate",
+          "loro": "comprano"
+        },
+        "example": "Compro il pane.",
+        "translation": "I buy bread."
+      }
+    },
+    "grammar_comparison": "Spanish 'comprar' and Italian 'comprare' share Latin root. French 'acheter' from 'accaptare'."
+  },
+  {
+    "id": 52,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to walk",
+    "languages": {
+      "french": {
+        "verb": "marcher",
+        "conjugation": {
+          "je": "marche",
+          "tu": "marches",
+          "il/elle": "marche",
+          "nous": "marchons",
+          "vous": "marchez",
+          "ils/elles": "marchent"
+        },
+        "example": "Je marche vite.",
+        "translation": "I walk fast."
+      },
+      "spanish": {
+        "verb": "caminar",
+        "conjugation": {
+          "yo": "camino",
+          "tú": "caminas",
+          "él/ella": "camina",
+          "nosotros": "caminamos",
+          "vosotros": "camináis",
+          "ellos/ellas": "caminan"
+        },
+        "example": "Camino rápido.",
+        "translation": "I walk fast."
+      },
+      "italian": {
+        "verb": "camminare",
+        "conjugation": {
+          "io": "cammino",
+          "tu": "cammini",
+          "lui/lei": "cammina",
+          "noi": "camminiamo",
+          "voi": "camminate",
+          "loro": "camminano"
+        },
+        "example": "Cammino veloce.",
+        "translation": "I walk fast."
+      }
+    },
+    "grammar_comparison": "Spanish 'caminar' and Italian 'camminare' from Latin 'caminare'. French 'marcher' from Frankish."
+  },
+  {
+    "id": 53,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to sing",
+    "languages": {
+      "french": {
+        "verb": "chanter",
+        "conjugation": {
+          "je": "chante",
+          "tu": "chantes",
+          "il/elle": "chante",
+          "nous": "chantons",
+          "vous": "chantez",
+          "ils/elles": "chantent"
+        },
+        "example": "Je chante bien.",
+        "translation": "I sing well."
+      },
+      "spanish": {
+        "verb": "cantar",
+        "conjugation": {
+          "yo": "canto",
+          "tú": "cantas",
+          "él/ella": "canta",
+          "nosotros": "cantamos",
+          "vosotros": "cantáis",
+          "ellos/ellas": "cantan"
+        },
+        "example": "Canto bien.",
+        "translation": "I sing well."
+      },
+      "italian": {
+        "verb": "cantare",
+        "conjugation": {
+          "io": "canto",
+          "tu": "canti",
+          "lui/lei": "canta",
+          "noi": "cantiamo",
+          "voi": "cantate",
+          "loro": "cantano"
+        },
+        "example": "Canto bene.",
+        "translation": "I sing well."
+      }
+    },
+    "grammar_comparison": "All from Latin 'cantare'. Very regular across all three languages."
+  },
+  {
+    "id": 54,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to dance",
+    "languages": {
+      "french": {
+        "verb": "danser",
+        "conjugation": {
+          "je": "danse",
+          "tu": "danses",
+          "il/elle": "danse",
+          "nous": "dansons",
+          "vous": "dansez",
+          "ils/elles": "dansent"
+        },
+        "example": "Je danse le tango.",
+        "translation": "I dance the tango."
+      },
+      "spanish": {
+        "verb": "bailar",
+        "conjugation": {
+          "yo": "bailo",
+          "tú": "bailas",
+          "él/ella": "baila",
+          "nosotros": "bailamos",
+          "vosotros": "bailáis",
+          "ellos/ellas": "bailan"
+        },
+        "example": "Bailo el tango.",
+        "translation": "I dance the tango."
+      },
+      "italian": {
+        "verb": "ballare",
+        "conjugation": {
+          "io": "ballo",
+          "tu": "balli",
+          "lui/lei": "balla",
+          "noi": "balliamo",
+          "voi": "ballate",
+          "loro": "ballano"
+        },
+        "example": "Ballo il tango.",
+        "translation": "I dance the tango."
+      }
+    },
+    "grammar_comparison": "French 'danser' from Frankish. Spanish 'bailar' and Italian 'ballare' from Late Latin 'ballare'."
+  },
+  {
+    "id": 55,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to play",
+    "languages": {
+      "french": {
+        "verb": "jouer",
+        "conjugation": {
+          "je": "joue",
+          "tu": "joues",
+          "il/elle": "joue",
+          "nous": "jouons",
+          "vous": "jouez",
+          "ils/elles": "jouent"
+        },
+        "example": "Je joue au football.",
+        "translation": "I play football."
+      },
+      "spanish": {
+        "verb": "jugar",
+        "conjugation": {
+          "yo": "juego",
+          "tú": "juegas",
+          "él/ella": "juega",
+          "nosotros": "jugamos",
+          "vosotros": "jugáis",
+          "ellos/ellas": "juegan"
+        },
+        "example": "Juego al fútbol.",
+        "translation": "I play football."
+      },
+      "italian": {
+        "verb": "giocare",
+        "conjugation": {
+          "io": "gioco",
+          "tu": "giochi",
+          "lui/lei": "gioca",
+          "noi": "giochiamo",
+          "voi": "giocate",
+          "loro": "giocano"
+        },
+        "example": "Gioco a calcio.",
+        "translation": "I play football."
+      }
+    },
+    "grammar_comparison": "All from Latin 'jocare'. Spanish has u→ue stem change. Italian 'calcio' means football (kick)."
+  },
+  {
+    "id": 56,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to study",
+    "languages": {
+      "french": {
+        "verb": "étudier",
+        "conjugation": {
+          "je": "étudie",
+          "tu": "étudies",
+          "il/elle": "étudie",
+          "nous": "étudions",
+          "vous": "étudiez",
+          "ils/elles": "étudient"
+        },
+        "example": "J'étudie le français.",
+        "translation": "I study French."
+      },
+      "spanish": {
+        "verb": "estudiar",
+        "conjugation": {
+          "yo": "estudio",
+          "tú": "estudias",
+          "él/ella": "estudia",
+          "nosotros": "estudiamos",
+          "vosotros": "estudiáis",
+          "ellos/ellas": "estudian"
+        },
+        "example": "Estudio español.",
+        "translation": "I study Spanish."
+      },
+      "italian": {
+        "verb": "studiare",
+        "conjugation": {
+          "io": "studio",
+          "tu": "studi",
+          "lui/lei": "studia",
+          "noi": "studiamo",
+          "voi": "studiate",
+          "loro": "studiano"
+        },
+        "example": "Studio l'italiano.",
+        "translation": "I study Italian."
+      }
+    },
+    "grammar_comparison": "All from Latin 'studiare'. Very regular. Each example sentence references its own language!"
+  },
+  {
+    "id": 57,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to work",
+    "languages": {
+      "french": {
+        "verb": "travailler",
+        "conjugation": {
+          "je": "travaille",
+          "tu": "travailles",
+          "il/elle": "travaille",
+          "nous": "travaillons",
+          "vous": "travaillez",
+          "ils/elles": "travaillent"
+        },
+        "example": "Je travaille ici.",
+        "translation": "I work here."
+      },
+      "spanish": {
+        "verb": "trabajar",
+        "conjugation": {
+          "yo": "trabajo",
+          "tú": "trabajas",
+          "él/ella": "trabaja",
+          "nosotros": "trabajamos",
+          "vosotros": "trabajáis",
+          "ellos/ellas": "trabajan"
+        },
+        "example": "Trabajo aquí.",
+        "translation": "I work here."
+      },
+      "italian": {
+        "verb": "lavorare",
+        "conjugation": {
+          "io": "lavoro",
+          "tu": "lavori",
+          "lui/lei": "lavora",
+          "noi": "lavoriamo",
+          "voi": "lavorate",
+          "loro": "lavorano"
+        },
+        "example": "Lavoro qui.",
+        "translation": "I work here."
+      }
+    },
+    "grammar_comparison": "French/Spanish from Latin 'tripalium'. Italian 'lavorare' from Latin 'laborare'."
+  },
+  {
+    "id": 58,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to listen",
+    "languages": {
+      "french": {
+        "verb": "écouter",
+        "conjugation": {
+          "je": "écoute",
+          "tu": "écoutes",
+          "il/elle": "écoute",
+          "nous": "écoutons",
+          "vous": "écoutez",
+          "ils/elles": "écoutent"
+        },
+        "example": "J'écoute de la musique.",
+        "translation": "I listen to music."
+      },
+      "spanish": {
+        "verb": "escuchar",
+        "conjugation": {
+          "yo": "escucho",
+          "tú": "escuchas",
+          "él/ella": "escucha",
+          "nosotros": "escuchamos",
+          "vosotros": "escucháis",
+          "ellos/ellas": "escuchan"
+        },
+        "example": "Escucho música.",
+        "translation": "I listen to music."
+      },
+      "italian": {
+        "verb": "ascoltare",
+        "conjugation": {
+          "io": "ascolto",
+          "tu": "ascolti",
+          "lui/lei": "ascolta",
+          "noi": "ascoltiamo",
+          "voi": "ascoltate",
+          "loro": "ascoltano"
+        },
+        "example": "Ascolto la musica.",
+        "translation": "I listen to music."
+      }
+    },
+    "grammar_comparison": "All from Latin 'auscultare'. All regular first conjugation verbs."
+  },
+  {
+    "id": 59,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to understand",
+    "languages": {
+      "french": {
+        "verb": "comprendre",
+        "conjugation": {
+          "je": "comprends",
+          "tu": "comprends",
+          "il/elle": "comprend",
+          "nous": "comprenons",
+          "vous": "comprenez",
+          "ils/elles": "comprennent"
+        },
+        "example": "Je comprends tout.",
+        "translation": "I understand everything."
+      },
+      "spanish": {
+        "verb": "entender",
+        "conjugation": {
+          "yo": "entiendo",
+          "tú": "entiendes",
+          "él/ella": "entiende",
+          "nosotros": "entendemos",
+          "vosotros": "entendéis",
+          "ellos/ellas": "entienden"
+        },
+        "example": "Entiendo todo.",
+        "translation": "I understand everything."
+      },
+      "italian": {
+        "verb": "capire",
+        "conjugation": {
+          "io": "capisco",
+          "tu": "capisci",
+          "lui/lei": "capisce",
+          "noi": "capiamo",
+          "voi": "capite",
+          "loro": "capiscono"
+        },
+        "example": "Capisco tutto.",
+        "translation": "I understand everything."
+      }
+    },
+    "grammar_comparison": "Three different roots! French 'comprendre', Spanish 'entender', Italian 'capire'. Italian adds -isc- infix."
+  },
+  {
+    "id": 60,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to wait / hope",
+    "languages": {
+      "french": {
+        "verb": "attendre",
+        "conjugation": {
+          "je": "attends",
+          "tu": "attends",
+          "il/elle": "attend",
+          "nous": "attendons",
+          "vous": "attendez",
+          "ils/elles": "attendent"
+        },
+        "example": "J'attends le bus.",
+        "translation": "I wait for the bus."
+      },
+      "spanish": {
+        "verb": "esperar",
+        "conjugation": {
+          "yo": "espero",
+          "tú": "esperas",
+          "él/ella": "espera",
+          "nosotros": "esperamos",
+          "vosotros": "esperáis",
+          "ellos/ellas": "esperan"
+        },
+        "example": "Espero el autobús.",
+        "translation": "I wait for the bus."
+      },
+      "italian": {
+        "verb": "aspettare",
+        "conjugation": {
+          "io": "aspetto",
+          "tu": "aspetti",
+          "lui/lei": "aspetta",
+          "noi": "aspettiamo",
+          "voi": "aspettate",
+          "loro": "aspettano"
+        },
+        "example": "Aspetto l'autobus.",
+        "translation": "I wait for the bus."
+      }
+    },
+    "grammar_comparison": "Spanish 'esperar' also means 'to hope'. French 'attendre' and Italian 'aspettare' only mean 'to wait'."
+  },
+  {
+    "id": 61,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to run",
+    "languages": {
+      "french": {
+        "verb": "courir",
+        "conjugation": {
+          "je": "cours",
+          "tu": "cours",
+          "il/elle": "court",
+          "nous": "courons",
+          "vous": "courez",
+          "ils/elles": "courent"
+        },
+        "example": "Je cours le matin.",
+        "translation": "I run in the morning."
+      },
+      "spanish": {
+        "verb": "correr",
+        "conjugation": {
+          "yo": "corro",
+          "tú": "corres",
+          "él/ella": "corre",
+          "nosotros": "corremos",
+          "vosotros": "corréis",
+          "ellos/ellas": "corren"
+        },
+        "example": "Corro por la mañana.",
+        "translation": "I run in the morning."
+      },
+      "italian": {
+        "verb": "correre",
+        "conjugation": {
+          "io": "corro",
+          "tu": "corri",
+          "lui/lei": "corre",
+          "noi": "corriamo",
+          "voi": "correte",
+          "loro": "corrono"
+        },
+        "example": "Corro la mattina.",
+        "translation": "I run in the morning."
+      }
+    },
+    "grammar_comparison": "All from Latin 'currere'. French 'courir' is irregular. Spanish and Italian are regular."
+  },
+  {
+    "id": 62,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to open",
+    "languages": {
+      "french": {
+        "verb": "ouvrir",
+        "conjugation": {
+          "je": "ouvre",
+          "tu": "ouvres",
+          "il/elle": "ouvre",
+          "nous": "ouvrons",
+          "vous": "ouvrez",
+          "ils/elles": "ouvrent"
+        },
+        "example": "J'ouvre la porte.",
+        "translation": "I open the door."
+      },
+      "spanish": {
+        "verb": "abrir",
+        "conjugation": {
+          "yo": "abro",
+          "tú": "abres",
+          "él/ella": "abre",
+          "nosotros": "abrimos",
+          "vosotros": "abrís",
+          "ellos/ellas": "abren"
+        },
+        "example": "Abro la puerta.",
+        "translation": "I open the door."
+      },
+      "italian": {
+        "verb": "aprire",
+        "conjugation": {
+          "io": "apro",
+          "tu": "apri",
+          "lui/lei": "apre",
+          "noi": "apriamo",
+          "voi": "aprite",
+          "loro": "aprono"
+        },
+        "example": "Apro la porta.",
+        "translation": "I open the door."
+      }
+    },
+    "grammar_comparison": "Spanish 'abrir' and Italian 'aprire' from Latin 'aperire'. French 'ouvrir' from 'operire'."
+  },
+  {
+    "id": 63,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to close",
+    "languages": {
+      "french": {
+        "verb": "fermer",
+        "conjugation": {
+          "je": "ferme",
+          "tu": "fermes",
+          "il/elle": "ferme",
+          "nous": "fermons",
+          "vous": "fermez",
+          "ils/elles": "ferment"
+        },
+        "example": "Je ferme la fenêtre.",
+        "translation": "I close the window."
+      },
+      "spanish": {
+        "verb": "cerrar",
+        "conjugation": {
+          "yo": "cierro",
+          "tú": "cierras",
+          "él/ella": "cierra",
+          "nosotros": "cerramos",
+          "vosotros": "cerráis",
+          "ellos/ellas": "cierran"
+        },
+        "example": "Cierro la ventana.",
+        "translation": "I close the window."
+      },
+      "italian": {
+        "verb": "chiudere",
+        "conjugation": {
+          "io": "chiudo",
+          "tu": "chiudi",
+          "lui/lei": "chiude",
+          "noi": "chiudiamo",
+          "voi": "chiudete",
+          "loro": "chiudono"
+        },
+        "example": "Chiudo la finestra.",
+        "translation": "I close the window."
+      }
+    },
+    "grammar_comparison": "Three different roots: French 'fermer' (firmare), Spanish 'cerrar' (serare), Italian 'chiudere' (claudere)."
+  },
+  {
+    "id": 64,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to call",
+    "languages": {
+      "french": {
+        "verb": "appeler",
+        "conjugation": {
+          "je": "appelle",
+          "tu": "appelles",
+          "il/elle": "appelle",
+          "nous": "appelons",
+          "vous": "appelez",
+          "ils/elles": "appellent"
+        },
+        "example": "J'appelle ma mère.",
+        "translation": "I call my mother."
+      },
+      "spanish": {
+        "verb": "llamar",
+        "conjugation": {
+          "yo": "llamo",
+          "tú": "llamas",
+          "él/ella": "llama",
+          "nosotros": "llamamos",
+          "vosotros": "llamáis",
+          "ellos/ellas": "llaman"
+        },
+        "example": "Llamo a mi madre.",
+        "translation": "I call my mother."
+      },
+      "italian": {
+        "verb": "chiamare",
+        "conjugation": {
+          "io": "chiamo",
+          "tu": "chiami",
+          "lui/lei": "chiama",
+          "noi": "chiamiamo",
+          "voi": "chiamate",
+          "loro": "chiamano"
+        },
+        "example": "Chiamo mia madre.",
+        "translation": "I call my mother."
+      }
+    },
+    "grammar_comparison": "All from Latin 'clamare'. Spanish 'llamar' (cl→ll). Italian 'chiamare' (cl→chi). French 'appeler' from 'appellare'."
+  },
+  {
+    "id": 65,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to carry / wear",
+    "languages": {
+      "french": {
+        "verb": "porter",
+        "conjugation": {
+          "je": "porte",
+          "tu": "portes",
+          "il/elle": "porte",
+          "nous": "portons",
+          "vous": "portez",
+          "ils/elles": "portent"
+        },
+        "example": "Je porte une veste.",
+        "translation": "I wear a jacket."
+      },
+      "spanish": {
+        "verb": "llevar",
+        "conjugation": {
+          "yo": "llevo",
+          "tú": "llevas",
+          "él/ella": "lleva",
+          "nosotros": "llevamos",
+          "vosotros": "lleváis",
+          "ellos/ellas": "llevan"
+        },
+        "example": "Llevo una chaqueta.",
+        "translation": "I wear a jacket."
+      },
+      "italian": {
+        "verb": "portare",
+        "conjugation": {
+          "io": "porto",
+          "tu": "porti",
+          "lui/lei": "porta",
+          "noi": "portiamo",
+          "voi": "portate",
+          "loro": "portano"
+        },
+        "example": "Porto una giacca.",
+        "translation": "I wear a jacket."
+      }
+    },
+    "grammar_comparison": "French 'porter' and Italian 'portare' from Latin 'portare'. Spanish 'llevar' from Latin 'levare' (to lift)."
+  },
+  {
+    "id": 66,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to take",
+    "languages": {
+      "french": {
+        "verb": "prendre",
+        "conjugation": {
+          "je": "prends",
+          "tu": "prends",
+          "il/elle": "prend",
+          "nous": "prenons",
+          "vous": "prenez",
+          "ils/elles": "prennent"
+        },
+        "example": "Je prends le train.",
+        "translation": "I take the train."
+      },
+      "spanish": {
+        "verb": "tomar",
+        "conjugation": {
+          "yo": "tomo",
+          "tú": "tomas",
+          "él/ella": "toma",
+          "nosotros": "tomamos",
+          "vosotros": "tomáis",
+          "ellos/ellas": "toman"
+        },
+        "example": "Tomo el tren.",
+        "translation": "I take the train."
+      },
+      "italian": {
+        "verb": "prendere",
+        "conjugation": {
+          "io": "prendo",
+          "tu": "prendi",
+          "lui/lei": "prende",
+          "noi": "prendiamo",
+          "voi": "prendete",
+          "loro": "prendono"
+        },
+        "example": "Prendo il treno.",
+        "translation": "I take the train."
+      }
+    },
+    "grammar_comparison": "French 'prendre' and Italian 'prendere' from Latin 'prendere'. Spanish 'tomar' from Greek 'tomos'."
+  },
+  {
+    "id": 67,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to look for",
+    "languages": {
+      "french": {
+        "verb": "chercher",
+        "conjugation": {
+          "je": "cherche",
+          "tu": "cherches",
+          "il/elle": "cherche",
+          "nous": "cherchons",
+          "vous": "cherchez",
+          "ils/elles": "cherchent"
+        },
+        "example": "Je cherche mes clés.",
+        "translation": "I look for my keys."
+      },
+      "spanish": {
+        "verb": "buscar",
+        "conjugation": {
+          "yo": "busco",
+          "tú": "buscas",
+          "él/ella": "busca",
+          "nosotros": "buscamos",
+          "vosotros": "buscáis",
+          "ellos/ellas": "buscan"
+        },
+        "example": "Busco mis llaves.",
+        "translation": "I look for my keys."
+      },
+      "italian": {
+        "verb": "cercare",
+        "conjugation": {
+          "io": "cerco",
+          "tu": "cerchi",
+          "lui/lei": "cerca",
+          "noi": "cerchiamo",
+          "voi": "cercate",
+          "loro": "cercano"
+        },
+        "example": "Cerco le mie chiavi.",
+        "translation": "I look for my keys."
+      }
+    },
+    "grammar_comparison": "French 'chercher' and Italian 'cercare' from Latin 'circare' (to circle). Spanish 'buscar' from Germanic."
+  },
+  {
+    "id": 68,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to help",
+    "languages": {
+      "french": {
+        "verb": "aider",
+        "conjugation": {
+          "je": "aide",
+          "tu": "aides",
+          "il/elle": "aide",
+          "nous": "aidons",
+          "vous": "aidez",
+          "ils/elles": "aident"
+        },
+        "example": "Je t'aide.",
+        "translation": "I help you."
+      },
+      "spanish": {
+        "verb": "ayudar",
+        "conjugation": {
+          "yo": "ayudo",
+          "tú": "ayudas",
+          "él/ella": "ayuda",
+          "nosotros": "ayudamos",
+          "vosotros": "ayudáis",
+          "ellos/ellas": "ayudan"
+        },
+        "example": "Te ayudo.",
+        "translation": "I help you."
+      },
+      "italian": {
+        "verb": "aiutare",
+        "conjugation": {
+          "io": "aiuto",
+          "tu": "aiuti",
+          "lui/lei": "aiuta",
+          "noi": "aiutiamo",
+          "voi": "aiutate",
+          "loro": "aiutano"
+        },
+        "example": "Ti aiuto.",
+        "translation": "I help you."
+      }
+    },
+    "grammar_comparison": "All from Latin 'adjutare'. The root is recognizable across all three: aid-/ayud-/aiut-."
+  },
+  {
+    "id": 69,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to love",
+    "languages": {
+      "french": {
+        "verb": "aimer",
+        "conjugation": {
+          "je": "aime",
+          "tu": "aimes",
+          "il/elle": "aime",
+          "nous": "aimons",
+          "vous": "aimez",
+          "ils/elles": "aiment"
+        },
+        "example": "J'aime la musique.",
+        "translation": "I love music."
+      },
+      "spanish": {
+        "verb": "amar",
+        "conjugation": {
+          "yo": "amo",
+          "tú": "amas",
+          "él/ella": "ama",
+          "nosotros": "amamos",
+          "vosotros": "amáis",
+          "ellos/ellas": "aman"
+        },
+        "example": "Amo la música.",
+        "translation": "I love music."
+      },
+      "italian": {
+        "verb": "amare",
+        "conjugation": {
+          "io": "amo",
+          "tu": "ami",
+          "lui/lei": "ama",
+          "noi": "amiamo",
+          "voi": "amate",
+          "loro": "amano"
+        },
+        "example": "Amo la musica.",
+        "translation": "I love music."
+      }
+    },
+    "grammar_comparison": "All from Latin 'amare'. French 'aimer' also means 'to like'. Spanish/Italian 'amar' is stronger (love only)."
+  },
+  {
+    "id": 70,
+    "level": "A1",
+    "category": "verb",
+    "topic": "to learn",
+    "languages": {
+      "french": {
+        "verb": "apprendre",
+        "conjugation": {
+          "je": "apprends",
+          "tu": "apprends",
+          "il/elle": "apprend",
+          "nous": "apprenons",
+          "vous": "apprenez",
+          "ils/elles": "apprennent"
+        },
+        "example": "J'apprends vite.",
+        "translation": "I learn fast."
+      },
+      "spanish": {
+        "verb": "aprender",
+        "conjugation": {
+          "yo": "aprendo",
+          "tú": "aprendes",
+          "él/ella": "aprende",
+          "nosotros": "aprendemos",
+          "vosotros": "aprendéis",
+          "ellos/ellas": "aprenden"
+        },
+        "example": "Aprendo rápido.",
+        "translation": "I learn fast."
+      },
+      "italian": {
+        "verb": "imparare",
+        "conjugation": {
+          "io": "imparo",
+          "tu": "impari",
+          "lui/lei": "impara",
+          "noi": "impariamo",
+          "voi": "imparate",
+          "loro": "imparano"
+        },
+        "example": "Imparo in fretta.",
+        "translation": "I learn fast."
+      }
+    },
+    "grammar_comparison": "French/Spanish from Latin 'apprehendere'. Italian 'imparare' from 'imparare' (different Latin root)."
+  },
+  {
+    "id": 71,
+    "level": "A1",
+    "category": "noun",
+    "topic": "day",
+    "languages": {
+      "french": {
+        "word": "jour",
+        "gender": "m.",
+        "plural": "jours",
+        "example": "C'est un beau jour.",
+        "translation": "It's a beautiful day."
+      },
+      "spanish": {
+        "word": "día",
+        "gender": "m.",
+        "plural": "días",
+        "example": "Es un día bonito.",
+        "translation": "It's a beautiful day."
+      },
+      "italian": {
+        "word": "giorno",
+        "gender": "m.",
+        "plural": "giorni",
+        "example": "È un bel giorno.",
+        "translation": "It's a beautiful day."
+      }
+    },
+    "grammar_comparison": "All from Latin 'diurnum'. 'Bonjour/buenos días/buongiorno' = good day."
+  },
+  {
+    "id": 72,
+    "level": "A1",
+    "category": "noun",
+    "topic": "book",
+    "languages": {
+      "french": {
+        "word": "livre",
+        "gender": "m.",
+        "plural": "livres",
+        "example": "Je lis un livre.",
+        "translation": "I read a book."
+      },
+      "spanish": {
+        "word": "libro",
+        "gender": "m.",
+        "plural": "libros",
+        "example": "Leo un libro.",
+        "translation": "I read a book."
+      },
+      "italian": {
+        "word": "libro",
+        "gender": "m.",
+        "plural": "libri",
+        "example": "Leggo un libro.",
+        "translation": "I read a book."
+      }
+    },
+    "grammar_comparison": "All from Latin 'liber'. Spanish and Italian share 'libro'. French 'livre' also means 'pound'."
+  },
+  {
+    "id": 73,
+    "level": "A1",
+    "category": "noun",
+    "topic": "door",
+    "languages": {
+      "french": {
+        "word": "porte",
+        "gender": "f.",
+        "plural": "portes",
+        "example": "La porte est ouverte.",
+        "translation": "The door is open."
+      },
+      "spanish": {
+        "word": "puerta",
+        "gender": "f.",
+        "plural": "puertas",
+        "example": "La puerta está abierta.",
+        "translation": "The door is open."
+      },
+      "italian": {
+        "word": "porta",
+        "gender": "f.",
+        "plural": "porte",
+        "example": "La porta è aperta.",
+        "translation": "The door is open."
+      }
+    },
+    "grammar_comparison": "All from Latin 'porta'. Very similar: porte/puerta/porta."
+  },
+  {
+    "id": 74,
+    "level": "A1",
+    "category": "noun",
+    "topic": "car",
+    "languages": {
+      "french": {
+        "word": "voiture",
+        "gender": "f.",
+        "plural": "voitures",
+        "example": "J'ai une voiture rouge.",
+        "translation": "I have a red car."
+      },
+      "spanish": {
+        "word": "coche",
+        "gender": "m.",
+        "plural": "coches",
+        "example": "Tengo un coche rojo.",
+        "translation": "I have a red car."
+      },
+      "italian": {
+        "word": "macchina",
+        "gender": "f.",
+        "plural": "macchine",
+        "example": "Ho una macchina rossa.",
+        "translation": "I have a red car."
+      }
+    },
+    "grammar_comparison": "Three different words! French 'voiture' (transport), Spanish 'coche' (coach), Italian 'macchina' (machine)."
+  },
+  {
+    "id": 75,
+    "level": "A1",
+    "category": "noun",
+    "topic": "street",
+    "languages": {
+      "french": {
+        "word": "rue",
+        "gender": "f.",
+        "plural": "rues",
+        "example": "La rue est longue.",
+        "translation": "The street is long."
+      },
+      "spanish": {
+        "word": "calle",
+        "gender": "f.",
+        "plural": "calles",
+        "example": "La calle es larga.",
+        "translation": "The street is long."
+      },
+      "italian": {
+        "word": "strada",
+        "gender": "f.",
+        "plural": "strade",
+        "example": "La strada è lunga.",
+        "translation": "The street is long."
+      }
+    },
+    "grammar_comparison": "Three different roots: French 'rue' (ruga), Spanish 'calle' (callis), Italian 'strada' (strata)."
+  },
+  {
+    "id": 76,
+    "level": "A1",
+    "category": "noun",
+    "topic": "dog",
+    "languages": {
+      "french": {
+        "word": "chien / chienne",
+        "gender": "m./f.",
+        "plural": "chiens / chiennes",
+        "example": "J'ai un chien.",
+        "translation": "I have a dog."
+      },
+      "spanish": {
+        "word": "perro / perra",
+        "gender": "m./f.",
+        "plural": "perros / perras",
+        "example": "Tengo un perro.",
+        "translation": "I have a dog."
+      },
+      "italian": {
+        "word": "cane / cagna",
+        "gender": "m./f.",
+        "plural": "cani / cagne",
+        "example": "Ho un cane.",
+        "translation": "I have a dog."
+      }
+    },
+    "grammar_comparison": "French 'chien' and Italian 'cane' from Latin 'canis'. Spanish 'perro' has uncertain pre-Roman origin."
+  },
+  {
+    "id": 77,
+    "level": "A1",
+    "category": "noun",
+    "topic": "cat",
+    "languages": {
+      "french": {
+        "word": "chat / chatte",
+        "gender": "m./f.",
+        "plural": "chats / chattes",
+        "example": "J'ai un chat noir.",
+        "translation": "I have a black cat."
+      },
+      "spanish": {
+        "word": "gato / gata",
+        "gender": "m./f.",
+        "plural": "gatos / gatas",
+        "example": "Tengo un gato negro.",
+        "translation": "I have a black cat."
+      },
+      "italian": {
+        "word": "gatto / gatta",
+        "gender": "m./f.",
+        "plural": "gatti / gatte",
+        "example": "Ho un gatto nero.",
+        "translation": "I have a black cat."
+      }
+    },
+    "grammar_comparison": "All from Latin 'cattus'. Very similar: chat/gato/gatto."
+  },
+  {
+    "id": 78,
+    "level": "A1",
+    "category": "noun",
+    "topic": "brother",
+    "languages": {
+      "french": {
+        "word": "frère",
+        "gender": "m.",
+        "plural": "frères",
+        "example": "Mon frère est grand.",
+        "translation": "My brother is tall."
+      },
+      "spanish": {
+        "word": "hermano",
+        "gender": "m.",
+        "plural": "hermanos",
+        "example": "Mi hermano es alto.",
+        "translation": "My brother is tall."
+      },
+      "italian": {
+        "word": "fratello",
+        "gender": "m.",
+        "plural": "fratelli",
+        "example": "Mio fratello è alto.",
+        "translation": "My brother is tall."
+      }
+    },
+    "grammar_comparison": "French 'frère' and Italian 'fratello' from Latin 'frater'. Spanish 'hermano' from Latin 'germanus'."
+  },
+  {
+    "id": 79,
+    "level": "A1",
+    "category": "noun",
+    "topic": "sister",
+    "languages": {
+      "french": {
+        "word": "sœur",
+        "gender": "f.",
+        "plural": "sœurs",
+        "example": "Ma sœur est gentille.",
+        "translation": "My sister is kind."
+      },
+      "spanish": {
+        "word": "hermana",
+        "gender": "f.",
+        "plural": "hermanas",
+        "example": "Mi hermana es amable.",
+        "translation": "My sister is kind."
+      },
+      "italian": {
+        "word": "sorella",
+        "gender": "f.",
+        "plural": "sorelle",
+        "example": "Mia sorella è gentile.",
+        "translation": "My sister is kind."
+      }
+    },
+    "grammar_comparison": "French 'sœur' and Italian 'sorella' from Latin 'soror'. Spanish 'hermana' from Latin 'germana'."
+  },
+  {
+    "id": 80,
+    "level": "A1",
+    "category": "noun",
+    "topic": "father",
+    "languages": {
+      "french": {
+        "word": "père",
+        "gender": "m.",
+        "plural": "pères",
+        "example": "Mon père travaille.",
+        "translation": "My father works."
+      },
+      "spanish": {
+        "word": "padre",
+        "gender": "m.",
+        "plural": "padres",
+        "example": "Mi padre trabaja.",
+        "translation": "My father works."
+      },
+      "italian": {
+        "word": "padre",
+        "gender": "m.",
+        "plural": "padri",
+        "example": "Mio padre lavora.",
+        "translation": "My father works."
+      }
+    },
+    "grammar_comparison": "All from Latin 'pater'. Spanish and Italian share 'padre'. French 'père' shortened over time."
+  },
+  {
+    "id": 81,
+    "level": "A1",
+    "category": "noun",
+    "topic": "mother",
+    "languages": {
+      "french": {
+        "word": "mère",
+        "gender": "f.",
+        "plural": "mères",
+        "example": "Ma mère cuisine bien.",
+        "translation": "My mother cooks well."
+      },
+      "spanish": {
+        "word": "madre",
+        "gender": "f.",
+        "plural": "madres",
+        "example": "Mi madre cocina bien.",
+        "translation": "My mother cooks well."
+      },
+      "italian": {
+        "word": "madre",
+        "gender": "f.",
+        "plural": "madri",
+        "example": "Mia madre cucina bene.",
+        "translation": "My mother cooks well."
+      }
+    },
+    "grammar_comparison": "All from Latin 'mater'. Spanish and Italian share 'madre'. French 'mère' shortened."
+  },
+  {
+    "id": 82,
+    "level": "A1",
+    "category": "noun",
+    "topic": "country",
+    "languages": {
+      "french": {
+        "word": "pays",
+        "gender": "m.",
+        "plural": "pays",
+        "example": "La France est un beau pays.",
+        "translation": "France is a beautiful country."
+      },
+      "spanish": {
+        "word": "país",
+        "gender": "m.",
+        "plural": "países",
+        "example": "España es un país bonito.",
+        "translation": "Spain is a beautiful country."
+      },
+      "italian": {
+        "word": "paese",
+        "gender": "m.",
+        "plural": "paesi",
+        "example": "L'Italia è un bel paese.",
+        "translation": "Italy is a beautiful country."
+      }
+    },
+    "grammar_comparison": "All from Latin 'pagus/pagensis'. Nearly identical: pays/país/paese."
+  },
+  {
+    "id": 83,
+    "level": "A1",
+    "category": "noun",
+    "topic": "language",
+    "languages": {
+      "french": {
+        "word": "langue",
+        "gender": "f.",
+        "plural": "langues",
+        "example": "Je parle trois langues.",
+        "translation": "I speak three languages."
+      },
+      "spanish": {
+        "word": "idioma",
+        "gender": "m.",
+        "plural": "idiomas",
+        "example": "Hablo tres idiomas.",
+        "translation": "I speak three languages."
+      },
+      "italian": {
+        "word": "lingua",
+        "gender": "f.",
+        "plural": "lingue",
+        "example": "Parlo tre lingue.",
+        "translation": "I speak three languages."
+      }
+    },
+    "grammar_comparison": "French 'langue' and Italian 'lingua' from Latin 'lingua'. Spanish 'idioma' from Greek 'idioma'."
+  },
+  {
+    "id": 84,
+    "level": "A1",
+    "category": "noun",
+    "topic": "hand",
+    "languages": {
+      "french": {
+        "word": "main",
+        "gender": "f.",
+        "plural": "mains",
+        "example": "Je lève la main.",
+        "translation": "I raise my hand."
+      },
+      "spanish": {
+        "word": "mano",
+        "gender": "f.",
+        "plural": "manos",
+        "example": "Levanto la mano.",
+        "translation": "I raise my hand."
+      },
+      "italian": {
+        "word": "mano",
+        "gender": "f.",
+        "plural": "mani",
+        "example": "Alzo la mano.",
+        "translation": "I raise my hand."
+      }
+    },
+    "grammar_comparison": "All from Latin 'manus'. Spanish 'mano' is feminine despite ending in -o (unusual!)."
+  },
+  {
+    "id": 85,
+    "level": "A1",
+    "category": "noun",
+    "topic": "head",
+    "languages": {
+      "french": {
+        "word": "tête",
+        "gender": "f.",
+        "plural": "têtes",
+        "example": "J'ai mal à la tête.",
+        "translation": "I have a headache."
+      },
+      "spanish": {
+        "word": "cabeza",
+        "gender": "f.",
+        "plural": "cabezas",
+        "example": "Me duele la cabeza.",
+        "translation": "I have a headache."
+      },
+      "italian": {
+        "word": "testa",
+        "gender": "f.",
+        "plural": "teste",
+        "example": "Mi fa male la testa.",
+        "translation": "I have a headache."
+      }
+    },
+    "grammar_comparison": "French 'tête' and Italian 'testa' from Latin 'testa' (pot/shell). Spanish 'cabeza' from Latin 'capitia'."
+  },
+  {
+    "id": 86,
+    "level": "A1",
+    "category": "noun",
+    "topic": "eye",
+    "languages": {
+      "french": {
+        "word": "œil",
+        "gender": "m.",
+        "plural": "yeux",
+        "example": "J'ai les yeux bleus.",
+        "translation": "I have blue eyes."
+      },
+      "spanish": {
+        "word": "ojo",
+        "gender": "m.",
+        "plural": "ojos",
+        "example": "Tengo los ojos azules.",
+        "translation": "I have blue eyes."
+      },
+      "italian": {
+        "word": "occhio",
+        "gender": "m.",
+        "plural": "occhi",
+        "example": "Ho gli occhi azzurri.",
+        "translation": "I have blue eyes."
+      }
+    },
+    "grammar_comparison": "All from Latin 'oculus'. French 'œil→yeux' is one of the most irregular plurals in French!"
+  },
+  {
+    "id": 87,
+    "level": "A1",
+    "category": "noun",
+    "topic": "heart",
+    "languages": {
+      "french": {
+        "word": "cœur",
+        "gender": "m.",
+        "plural": "cœurs",
+        "example": "Mon cœur bat vite.",
+        "translation": "My heart beats fast."
+      },
+      "spanish": {
+        "word": "corazón",
+        "gender": "m.",
+        "plural": "corazones",
+        "example": "Mi corazón late rápido.",
+        "translation": "My heart beats fast."
+      },
+      "italian": {
+        "word": "cuore",
+        "gender": "m.",
+        "plural": "cuori",
+        "example": "Il mio cuore batte forte.",
+        "translation": "My heart beats fast."
+      }
+    },
+    "grammar_comparison": "All from Latin 'cor'. French 'cœur' and Italian 'cuore' are closer. Spanish 'corazón' added augmentative suffix."
+  },
+  {
+    "id": 88,
+    "level": "A1",
+    "category": "noun",
+    "topic": "sun",
+    "languages": {
+      "french": {
+        "word": "soleil",
+        "gender": "m.",
+        "plural": "soleils",
+        "example": "Le soleil brille.",
+        "translation": "The sun shines."
+      },
+      "spanish": {
+        "word": "sol",
+        "gender": "m.",
+        "plural": "soles",
+        "example": "El sol brilla.",
+        "translation": "The sun shines."
+      },
+      "italian": {
+        "word": "sole",
+        "gender": "m.",
+        "plural": "soli",
+        "example": "Il sole splende.",
+        "translation": "The sun shines."
+      }
+    },
+    "grammar_comparison": "All from Latin 'sol'. Spanish keeps it shortest. French 'soleil' from 'soliculus'. Italian 'sole' close to Latin."
+  },
+  {
+    "id": 89,
+    "level": "A1",
+    "category": "noun",
+    "topic": "sea",
+    "languages": {
+      "french": {
+        "word": "mer",
+        "gender": "f.",
+        "plural": "mers",
+        "example": "La mer est calme.",
+        "translation": "The sea is calm."
+      },
+      "spanish": {
+        "word": "mar",
+        "gender": "m./f.",
+        "plural": "mares",
+        "example": "El mar está tranquilo.",
+        "translation": "The sea is calm."
+      },
+      "italian": {
+        "word": "mare",
+        "gender": "m.",
+        "plural": "mari",
+        "example": "Il mare è calmo.",
+        "translation": "The sea is calm."
+      }
+    },
+    "grammar_comparison": "All from Latin 'mare'. Spanish 'mar' can be masculine or feminine. French 'mer' is always feminine."
+  },
+  {
+    "id": 90,
+    "level": "A1",
+    "category": "noun",
+    "topic": "table",
+    "languages": {
+      "french": {
+        "word": "table",
+        "gender": "f.",
+        "plural": "tables",
+        "example": "La table est ronde.",
+        "translation": "The table is round."
+      },
+      "spanish": {
+        "word": "mesa",
+        "gender": "f.",
+        "plural": "mesas",
+        "example": "La mesa es redonda.",
+        "translation": "The table is round."
+      },
+      "italian": {
+        "word": "tavolo",
+        "gender": "m.",
+        "plural": "tavoli",
+        "example": "Il tavolo è rotondo.",
+        "translation": "The table is round."
+      }
+    },
+    "grammar_comparison": "French 'table' from Latin 'tabula'. Spanish 'mesa' from Latin 'mensa'. Italian 'tavolo' from 'tabula'."
+  },
+  {
+    "id": 91,
+    "level": "A1",
+    "category": "noun",
+    "topic": "family",
+    "languages": {
+      "french": {
+        "word": "famille",
+        "gender": "f.",
+        "plural": "familles",
+        "example": "Ma famille est grande.",
+        "translation": "My family is big."
+      },
+      "spanish": {
+        "word": "familia",
+        "gender": "f.",
+        "plural": "familias",
+        "example": "Mi familia es grande.",
+        "translation": "My family is big."
+      },
+      "italian": {
+        "word": "famiglia",
+        "gender": "f.",
+        "plural": "famiglie",
+        "example": "La mia famiglia è grande.",
+        "translation": "My family is big."
+      }
+    },
+    "grammar_comparison": "All from Latin 'familia'. Very similar: famille/familia/famiglia."
+  },
+  {
+    "id": 92,
+    "level": "A1",
+    "category": "noun",
+    "topic": "room",
+    "languages": {
+      "french": {
+        "word": "chambre",
+        "gender": "f.",
+        "plural": "chambres",
+        "example": "Ma chambre est petite.",
+        "translation": "My room is small."
+      },
+      "spanish": {
+        "word": "habitación",
+        "gender": "f.",
+        "plural": "habitaciones",
+        "example": "Mi habitación es pequeña.",
+        "translation": "My room is small."
+      },
+      "italian": {
+        "word": "stanza",
+        "gender": "f.",
+        "plural": "stanze",
+        "example": "La mia stanza è piccola.",
+        "translation": "My room is small."
+      }
+    },
+    "grammar_comparison": "Three different words: French 'chambre' (camera), Spanish 'habitación' (habitatio), Italian 'stanza' (stantia)."
+  },
+  {
+    "id": 93,
+    "level": "A1",
+    "category": "noun",
+    "topic": "bread",
+    "languages": {
+      "french": {
+        "word": "pain",
+        "gender": "m.",
+        "plural": "pains",
+        "example": "Le pain est frais.",
+        "translation": "The bread is fresh."
+      },
+      "spanish": {
+        "word": "pan",
+        "gender": "m.",
+        "plural": "panes",
+        "example": "El pan está fresco.",
+        "translation": "The bread is fresh."
+      },
+      "italian": {
+        "word": "pane",
+        "gender": "m.",
+        "plural": "pani",
+        "example": "Il pane è fresco.",
+        "translation": "The bread is fresh."
+      }
+    },
+    "grammar_comparison": "All from Latin 'panis'. Nearly identical: pain/pan/pane."
+  },
+  {
+    "id": 94,
+    "level": "A1",
+    "category": "noun",
+    "topic": "window",
+    "languages": {
+      "french": {
+        "word": "fenêtre",
+        "gender": "f.",
+        "plural": "fenêtres",
+        "example": "La fenêtre est ouverte.",
+        "translation": "The window is open."
+      },
+      "spanish": {
+        "word": "ventana",
+        "gender": "f.",
+        "plural": "ventanas",
+        "example": "La ventana está abierta.",
+        "translation": "The window is open."
+      },
+      "italian": {
+        "word": "finestra",
+        "gender": "f.",
+        "plural": "finestre",
+        "example": "La finestra è aperta.",
+        "translation": "The window is open."
+      }
+    },
+    "grammar_comparison": "French 'fenêtre' and Italian 'finestra' from Latin 'fenestra'. Spanish 'ventana' from Latin 'ventus' (wind!)."
+  },
+  {
+    "id": 95,
+    "level": "A1",
+    "category": "noun",
+    "topic": "music",
+    "languages": {
+      "french": {
+        "word": "musique",
+        "gender": "f.",
+        "plural": "musiques",
+        "example": "J'aime la musique.",
+        "translation": "I love music."
+      },
+      "spanish": {
+        "word": "música",
+        "gender": "f.",
+        "plural": "músicas",
+        "example": "Me gusta la música.",
+        "translation": "I love music."
+      },
+      "italian": {
+        "word": "musica",
+        "gender": "f.",
+        "plural": "musiche",
+        "example": "Mi piace la musica.",
+        "translation": "I love music."
+      }
+    },
+    "grammar_comparison": "All from Latin 'musica' (from Greek). Nearly identical across all three."
+  },
+  {
+    "id": 96,
+    "level": "A1",
+    "category": "noun",
+    "topic": "child",
+    "languages": {
+      "french": {
+        "word": "enfant",
+        "gender": "m./f.",
+        "plural": "enfants",
+        "example": "L'enfant joue.",
+        "translation": "The child plays."
+      },
+      "spanish": {
+        "word": "niño / niña",
+        "gender": "m./f.",
+        "plural": "niños / niñas",
+        "example": "El niño juega.",
+        "translation": "The child plays."
+      },
+      "italian": {
+        "word": "bambino / bambina",
+        "gender": "m./f.",
+        "plural": "bambini / bambine",
+        "example": "Il bambino gioca.",
+        "translation": "The child plays."
+      }
+    },
+    "grammar_comparison": "Three different roots: French 'enfant' (infantem), Spanish 'niño' (uncertain), Italian 'bambino' (baby talk origin)."
+  },
+  {
+    "id": 97,
+    "level": "A1",
+    "category": "noun",
+    "topic": "flower",
+    "languages": {
+      "french": {
+        "word": "fleur",
+        "gender": "f.",
+        "plural": "fleurs",
+        "example": "La fleur est belle.",
+        "translation": "The flower is beautiful."
+      },
+      "spanish": {
+        "word": "flor",
+        "gender": "f.",
+        "plural": "flores",
+        "example": "La flor es hermosa.",
+        "translation": "The flower is beautiful."
+      },
+      "italian": {
+        "word": "fiore",
+        "gender": "m.",
+        "plural": "fiori",
+        "example": "Il fiore è bello.",
+        "translation": "The flower is beautiful."
+      }
+    },
+    "grammar_comparison": "All from Latin 'flos/florem'. Italian 'fiore' is masculine while French and Spanish are feminine!"
+  },
+  {
+    "id": 98,
+    "level": "A1",
+    "category": "noun",
+    "topic": "tree",
+    "languages": {
+      "french": {
+        "word": "arbre",
+        "gender": "m.",
+        "plural": "arbres",
+        "example": "L'arbre est grand.",
+        "translation": "The tree is tall."
+      },
+      "spanish": {
+        "word": "árbol",
+        "gender": "m.",
+        "plural": "árboles",
+        "example": "El árbol es alto.",
+        "translation": "The tree is tall."
+      },
+      "italian": {
+        "word": "albero",
+        "gender": "m.",
+        "plural": "alberi",
+        "example": "L'albero è alto.",
+        "translation": "The tree is tall."
+      }
+    },
+    "grammar_comparison": "All from Latin 'arbor'. Very similar: arbre/árbol/albero."
+  },
+  {
+    "id": 99,
+    "level": "A1",
+    "category": "noun",
+    "topic": "king",
+    "languages": {
+      "french": {
+        "word": "roi",
+        "gender": "m.",
+        "plural": "rois",
+        "example": "Le roi est puissant.",
+        "translation": "The king is powerful."
+      },
+      "spanish": {
+        "word": "rey",
+        "gender": "m.",
+        "plural": "reyes",
+        "example": "El rey es poderoso.",
+        "translation": "The king is powerful."
+      },
+      "italian": {
+        "word": "re",
+        "gender": "m.",
+        "plural": "re",
+        "example": "Il re è potente.",
+        "translation": "The king is powerful."
+      }
+    },
+    "grammar_comparison": "All from Latin 'rex/regem'. Italian 're' is invariable in plural. el Rey de España, le Roi de France."
+  },
+  {
+    "id": 100,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "small / little",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "small": {
+            "masculine_singular": "petit",
+            "feminine_singular": "petite",
+            "masculine_plural": "petits",
+            "feminine_plural": "petites"
+          }
+        },
+        "example": "Le chat est petit.",
+        "translation": "The cat is small."
+      },
+      "spanish": {
+        "adjectives": {
+          "small": {
+            "masculine_singular": "pequeño",
+            "feminine_singular": "pequeña",
+            "masculine_plural": "pequeños",
+            "feminine_plural": "pequeñas"
+          }
+        },
+        "example": "El gato es pequeño.",
+        "translation": "The cat is small."
+      },
+      "italian": {
+        "adjectives": {
+          "small": {
+            "masculine_singular": "piccolo",
+            "feminine_singular": "piccola",
+            "masculine_plural": "piccoli",
+            "feminine_plural": "piccole"
+          }
+        },
+        "example": "Il gatto è piccolo.",
+        "translation": "The cat is small."
+      }
+    },
+    "grammar_comparison": "Three different roots: French 'petit', Spanish 'pequeño', Italian 'piccolo'."
+  },
+  {
+    "id": 101,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "tall / high",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "tall": {
+            "masculine_singular": "grand",
+            "feminine_singular": "grande",
+            "masculine_plural": "grands",
+            "feminine_plural": "grandes"
+          }
+        },
+        "example": "Il est très grand.",
+        "translation": "He is very tall."
+      },
+      "spanish": {
+        "adjectives": {
+          "tall": {
+            "masculine_singular": "alto",
+            "feminine_singular": "alta",
+            "masculine_plural": "altos",
+            "feminine_plural": "altas"
+          }
+        },
+        "example": "Es muy alto.",
+        "translation": "He is very tall."
+      },
+      "italian": {
+        "adjectives": {
+          "tall": {
+            "masculine_singular": "alto",
+            "feminine_singular": "alta",
+            "masculine_plural": "alti",
+            "feminine_plural": "alte"
+          }
+        },
+        "example": "È molto alto.",
+        "translation": "He is very tall."
+      }
+    },
+    "grammar_comparison": "Spanish and Italian share 'alto' from Latin 'altus'. French uses 'grand' for both big and tall."
+  },
+  {
+    "id": 102,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "young",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "young": {
+            "masculine_singular": "jeune",
+            "feminine_singular": "jeune",
+            "masculine_plural": "jeunes",
+            "feminine_plural": "jeunes"
+          }
+        },
+        "example": "Elle est jeune.",
+        "translation": "She is young."
+      },
+      "spanish": {
+        "adjectives": {
+          "young": {
+            "masculine_singular": "joven",
+            "feminine_singular": "joven",
+            "masculine_plural": "jóvenes",
+            "feminine_plural": "jóvenes"
+          }
+        },
+        "example": "Ella es joven.",
+        "translation": "She is young."
+      },
+      "italian": {
+        "adjectives": {
+          "young": {
+            "masculine_singular": "giovane",
+            "feminine_singular": "giovane",
+            "masculine_plural": "giovani",
+            "feminine_plural": "giovani"
+          }
+        },
+        "example": "Lei è giovane.",
+        "translation": "She is young."
+      }
+    },
+    "grammar_comparison": "All from Latin 'juvenis'. Invariable for gender in all three languages: jeune/joven/giovane."
+  },
+  {
+    "id": 103,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "old (age)",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "old": {
+            "masculine_singular": "vieux",
+            "feminine_singular": "vieille",
+            "masculine_plural": "vieux",
+            "feminine_plural": "vieilles"
+          }
+        },
+        "example": "Mon grand-père est vieux.",
+        "translation": "My grandfather is old."
+      },
+      "spanish": {
+        "adjectives": {
+          "old": {
+            "masculine_singular": "viejo",
+            "feminine_singular": "vieja",
+            "masculine_plural": "viejos",
+            "feminine_plural": "viejas"
+          }
+        },
+        "example": "Mi abuelo es viejo.",
+        "translation": "My grandfather is old."
+      },
+      "italian": {
+        "adjectives": {
+          "old": {
+            "masculine_singular": "vecchio",
+            "feminine_singular": "vecchia",
+            "masculine_plural": "vecchi",
+            "feminine_plural": "vecchie"
+          }
+        },
+        "example": "Mio nonno è vecchio.",
+        "translation": "My grandfather is old."
+      }
+    },
+    "grammar_comparison": "All from Latin 'vetulus'. French has irregular form 'vieil' before vowels. Italian doubles 'cc' in 'vecchio'."
+  },
+  {
+    "id": 104,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "rich",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "rich": {
+            "masculine_singular": "riche",
+            "feminine_singular": "riche",
+            "masculine_plural": "riches",
+            "feminine_plural": "riches"
+          }
+        },
+        "example": "Il est riche.",
+        "translation": "He is rich."
+      },
+      "spanish": {
+        "adjectives": {
+          "rich": {
+            "masculine_singular": "rico",
+            "feminine_singular": "rica",
+            "masculine_plural": "ricos",
+            "feminine_plural": "ricas"
+          }
+        },
+        "example": "Es rico.",
+        "translation": "He is rich."
+      },
+      "italian": {
+        "adjectives": {
+          "rich": {
+            "masculine_singular": "ricco",
+            "feminine_singular": "ricca",
+            "masculine_plural": "ricchi",
+            "feminine_plural": "ricche"
+          }
+        },
+        "example": "È ricco.",
+        "translation": "He is rich."
+      }
+    },
+    "grammar_comparison": "All from Germanic 'rīki'. French 'riche' invariable for gender. Italian doubles 'cc'."
+  },
+  {
+    "id": 105,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "poor",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "poor": {
+            "masculine_singular": "pauvre",
+            "feminine_singular": "pauvre",
+            "masculine_plural": "pauvres",
+            "feminine_plural": "pauvres"
+          }
+        },
+        "example": "Il est pauvre.",
+        "translation": "He is poor."
+      },
+      "spanish": {
+        "adjectives": {
+          "poor": {
+            "masculine_singular": "pobre",
+            "feminine_singular": "pobre",
+            "masculine_plural": "pobres",
+            "feminine_plural": "pobres"
+          }
+        },
+        "example": "Es pobre.",
+        "translation": "He is poor."
+      },
+      "italian": {
+        "adjectives": {
+          "poor": {
+            "masculine_singular": "povero",
+            "feminine_singular": "povera",
+            "masculine_plural": "poveri",
+            "feminine_plural": "povere"
+          }
+        },
+        "example": "È povero.",
+        "translation": "He is poor."
+      }
+    },
+    "grammar_comparison": "All from Latin 'pauper'. French/Spanish invariable for gender. Italian 'povero' has full 4 forms."
+  },
+  {
+    "id": 106,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "hot",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "hot": {
+            "masculine_singular": "chaud",
+            "feminine_singular": "chaude",
+            "masculine_plural": "chauds",
+            "feminine_plural": "chaudes"
+          }
+        },
+        "example": "Le café est chaud.",
+        "translation": "The coffee is hot."
+      },
+      "spanish": {
+        "adjectives": {
+          "hot": {
+            "masculine_singular": "caliente",
+            "feminine_singular": "caliente",
+            "masculine_plural": "calientes",
+            "feminine_plural": "calientes"
+          }
+        },
+        "example": "El café está caliente.",
+        "translation": "The coffee is hot."
+      },
+      "italian": {
+        "adjectives": {
+          "hot": {
+            "masculine_singular": "caldo",
+            "feminine_singular": "calda",
+            "masculine_plural": "caldi",
+            "feminine_plural": "calde"
+          }
+        },
+        "example": "Il caffè è caldo.",
+        "translation": "The coffee is hot."
+      }
+    },
+    "grammar_comparison": "All from Latin 'calidus'. French 'chaud' and Italian 'caldo' have gender forms. Spanish 'caliente' is invariable."
+  },
+  {
+    "id": 107,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "cold",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "cold": {
+            "masculine_singular": "froid",
+            "feminine_singular": "froide",
+            "masculine_plural": "froids",
+            "feminine_plural": "froides"
+          }
+        },
+        "example": "L'eau est froide.",
+        "translation": "The water is cold."
+      },
+      "spanish": {
+        "adjectives": {
+          "cold": {
+            "masculine_singular": "frío",
+            "feminine_singular": "fría",
+            "masculine_plural": "fríos",
+            "feminine_plural": "frías"
+          }
+        },
+        "example": "El agua está fría.",
+        "translation": "The water is cold."
+      },
+      "italian": {
+        "adjectives": {
+          "cold": {
+            "masculine_singular": "freddo",
+            "feminine_singular": "fredda",
+            "masculine_plural": "freddi",
+            "feminine_plural": "fredde"
+          }
+        },
+        "example": "L'acqua è fredda.",
+        "translation": "The water is cold."
+      }
+    },
+    "grammar_comparison": "All from Latin 'frigidus'. French 'froid', Spanish 'frío', Italian 'freddo'."
+  },
+  {
+    "id": 108,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "long",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "long": {
+            "masculine_singular": "long",
+            "feminine_singular": "longue",
+            "masculine_plural": "longs",
+            "feminine_plural": "longues"
+          }
+        },
+        "example": "Le film est long.",
+        "translation": "The film is long."
+      },
+      "spanish": {
+        "adjectives": {
+          "long": {
+            "masculine_singular": "largo",
+            "feminine_singular": "larga",
+            "masculine_plural": "largos",
+            "feminine_plural": "largas"
+          }
+        },
+        "example": "La película es larga.",
+        "translation": "The film is long."
+      },
+      "italian": {
+        "adjectives": {
+          "long": {
+            "masculine_singular": "lungo",
+            "feminine_singular": "lunga",
+            "masculine_plural": "lunghi",
+            "feminine_plural": "lunghe"
+          }
+        },
+        "example": "Il film è lungo.",
+        "translation": "The film is long."
+      }
+    },
+    "grammar_comparison": "All from Latin 'longus'. French 'long/longue', Spanish 'largo', Italian 'lungo'."
+  },
+  {
+    "id": 109,
+    "level": "A1",
+    "category": "adjective",
+    "topic": "short (height)",
+    "languages": {
+      "french": {
+        "adjectives": {
+          "short": {
+            "masculine_singular": "court",
+            "feminine_singular": "courte",
+            "masculine_plural": "courts",
+            "feminine_plural": "courtes"
+          }
+        },
+        "example": "Le chemin est court.",
+        "translation": "The path is short."
+      },
+      "spanish": {
+        "adjectives": {
+          "short": {
+            "masculine_singular": "corto",
+            "feminine_singular": "corta",
+            "masculine_plural": "cortos",
+            "feminine_plural": "cortas"
+          }
+        },
+        "example": "El camino es corto.",
+        "translation": "The path is short."
+      },
+      "italian": {
+        "adjectives": {
+          "short": {
+            "masculine_singular": "corto",
+            "feminine_singular": "corta",
+            "masculine_plural": "corti",
+            "feminine_plural": "corte"
+          }
+        },
+        "example": "Il cammino è corto.",
+        "translation": "The path is short."
+      }
+    },
+    "grammar_comparison": "All from Latin 'curtus'. Very similar: court/corto/corto."
+  },
+  {
+    "id": 110,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "how are you?",
+    "languages": {
+      "french": {
+        "phrase": "Comment allez-vous?",
+        "formal": "Comment allez-vous?",
+        "informal": "Ça va?",
+        "example": "Bonjour! Comment allez-vous?",
+        "translation": "Hello! How are you?"
+      },
+      "spanish": {
+        "phrase": "¿Cómo estás?",
+        "formal": "¿Cómo está usted?",
+        "informal": "¿Cómo estás?",
+        "example": "¡Hola! ¿Cómo estás?",
+        "translation": "Hello! How are you?"
+      },
+      "italian": {
+        "phrase": "Come stai?",
+        "formal": "Come sta?",
+        "informal": "Come stai?",
+        "example": "Ciao! Come stai?",
+        "translation": "Hello! How are you?"
+      }
+    },
+    "grammar_comparison": "French has very different formal/informal. Spanish and Italian use verb forms for formality."
+  },
+  {
+    "id": 111,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "my name is...",
+    "languages": {
+      "french": {
+        "phrase": "Je m'appelle...",
+        "formal": "Je m'appelle...",
+        "informal": "Je m'appelle...",
+        "example": "Je m'appelle Marie.",
+        "translation": "My name is Marie."
+      },
+      "spanish": {
+        "phrase": "Me llamo...",
+        "formal": "Me llamo...",
+        "informal": "Me llamo...",
+        "example": "Me llamo María.",
+        "translation": "My name is María."
+      },
+      "italian": {
+        "phrase": "Mi chiamo...",
+        "formal": "Mi chiamo...",
+        "informal": "Mi chiamo...",
+        "example": "Mi chiamo Maria.",
+        "translation": "My name is Maria."
+      }
+    },
+    "grammar_comparison": "All literally mean 'I call myself'. French 's'appeler', Spanish 'llamarse', Italian 'chiamarsi' — all reflexive."
+  },
+  {
+    "id": 112,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "how much / how many?",
+    "languages": {
+      "french": {
+        "phrase": "Combien?",
+        "formal": "Combien coûte...?",
+        "informal": "C'est combien?",
+        "example": "Combien ça coûte?",
+        "translation": "How much does it cost?"
+      },
+      "spanish": {
+        "phrase": "¿Cuánto?",
+        "formal": "¿Cuánto cuesta...?",
+        "informal": "¿Cuánto es?",
+        "example": "¿Cuánto cuesta esto?",
+        "translation": "How much does this cost?"
+      },
+      "italian": {
+        "phrase": "Quanto?",
+        "formal": "Quanto costa...?",
+        "informal": "Quant'è?",
+        "example": "Quanto costa questo?",
+        "translation": "How much does this cost?"
+      }
+    },
+    "grammar_comparison": "French 'combien' is different. Spanish 'cuánto' and Italian 'quanto' from Latin 'quantum'."
+  },
+  {
+    "id": 113,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "where is...?",
+    "languages": {
+      "french": {
+        "phrase": "Où est...?",
+        "formal": "Où se trouve...?",
+        "informal": "Où est...?",
+        "example": "Où est la gare?",
+        "translation": "Where is the station?"
+      },
+      "spanish": {
+        "phrase": "¿Dónde está...?",
+        "formal": "¿Dónde se encuentra...?",
+        "informal": "¿Dónde está...?",
+        "example": "¿Dónde está la estación?",
+        "translation": "Where is the station?"
+      },
+      "italian": {
+        "phrase": "Dov'è...?",
+        "formal": "Dove si trova...?",
+        "informal": "Dov'è...?",
+        "example": "Dov'è la stazione?",
+        "translation": "Where is the station?"
+      }
+    },
+    "grammar_comparison": "French 'où', Spanish 'dónde', Italian 'dove' — all from Latin 'ubi/unde'. Formal versions use reflexive 'se trouver'."
+  },
+  {
+    "id": 114,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "I don't understand",
+    "languages": {
+      "french": {
+        "phrase": "Je ne comprends pas",
+        "formal": "Je ne comprends pas",
+        "informal": "Je comprends pas",
+        "example": "Excusez-moi, je ne comprends pas.",
+        "translation": "Excuse me, I don't understand."
+      },
+      "spanish": {
+        "phrase": "No entiendo",
+        "formal": "No entiendo",
+        "informal": "No entiendo",
+        "example": "Perdón, no entiendo.",
+        "translation": "Sorry, I don't understand."
+      },
+      "italian": {
+        "phrase": "Non capisco",
+        "formal": "Non capisco",
+        "informal": "Non capisco",
+        "example": "Scusi, non capisco.",
+        "translation": "Excuse me, I don't understand."
+      }
+    },
+    "grammar_comparison": "French uses ne...pas sandwich. Spanish puts 'no' before verb. Italian 'non' before verb. Essential travel phrase!"
+  },
+  {
+    "id": 115,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "I would like...",
+    "languages": {
+      "french": {
+        "phrase": "Je voudrais...",
+        "formal": "Je voudrais...",
+        "informal": "Je veux...",
+        "example": "Je voudrais un café, s'il vous plaît.",
+        "translation": "I would like a coffee, please."
+      },
+      "spanish": {
+        "phrase": "Quisiera... / Me gustaría...",
+        "formal": "Quisiera...",
+        "informal": "Quiero...",
+        "example": "Quisiera un café, por favor.",
+        "translation": "I would like a coffee, please."
+      },
+      "italian": {
+        "phrase": "Vorrei...",
+        "formal": "Vorrei...",
+        "informal": "Voglio...",
+        "example": "Vorrei un caffè, per favore.",
+        "translation": "I would like a coffee, please."
+      }
+    },
+    "grammar_comparison": "All use conditional tense for politeness. French 'voudrais', Spanish 'quisiera', Italian 'vorrei'."
+  },
+  {
+    "id": 116,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "nice to meet you",
+    "languages": {
+      "french": {
+        "phrase": "Enchanté(e)",
+        "formal": "Enchanté(e)",
+        "informal": "Enchanté(e)",
+        "example": "Enchanté de faire votre connaissance.",
+        "translation": "Pleased to meet you."
+      },
+      "spanish": {
+        "phrase": "Mucho gusto",
+        "formal": "Encantado/a de conocerle",
+        "informal": "Mucho gusto",
+        "example": "Mucho gusto en conocerte.",
+        "translation": "Pleased to meet you."
+      },
+      "italian": {
+        "phrase": "Piacere",
+        "formal": "Piacere di conoscerLa",
+        "informal": "Piacere",
+        "example": "Piacere di conoscerti.",
+        "translation": "Pleased to meet you."
+      }
+    },
+    "grammar_comparison": "French 'enchanté' = enchanted. Spanish 'mucho gusto' = much pleasure. Italian 'piacere' = pleasure."
+  },
+  {
+    "id": 117,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "what time is it?",
+    "languages": {
+      "french": {
+        "phrase": "Quelle heure est-il?",
+        "formal": "Quelle heure est-il?",
+        "informal": "Il est quelle heure?",
+        "example": "Excusez-moi, quelle heure est-il?",
+        "translation": "Excuse me, what time is it?"
+      },
+      "spanish": {
+        "phrase": "¿Qué hora es?",
+        "formal": "¿Qué hora es?",
+        "informal": "¿Qué hora es?",
+        "example": "Perdone, ¿qué hora es?",
+        "translation": "Excuse me, what time is it?"
+      },
+      "italian": {
+        "phrase": "Che ora è? / Che ore sono?",
+        "formal": "Che ore sono?",
+        "informal": "Che ora è?",
+        "example": "Scusi, che ore sono?",
+        "translation": "Excuse me, what time is it?"
+      }
+    },
+    "grammar_comparison": "Italian can use singular or plural depending on the hour. French inverts subject. Spanish is the simplest form."
+  },
+  {
+    "id": 118,
+    "level": "A1",
+    "category": "phrase",
+    "topic": "cheers / to your health",
+    "languages": {
+      "french": {
+        "phrase": "Santé! / À votre santé!",
+        "formal": "À votre santé!",
+        "informal": "Santé!",
+        "example": "Santé! À la vôtre!",
+        "translation": "Cheers! To yours!"
+      },
+      "spanish": {
+        "phrase": "¡Salud!",
+        "formal": "¡Salud!",
+        "informal": "¡Salud!",
+        "example": "¡Salud! ¡Por nosotros!",
+        "translation": "Cheers! To us!"
+      },
+      "italian": {
+        "phrase": "Salute! / Cin cin!",
+        "formal": "Alla salute!",
+        "informal": "Cin cin!",
+        "example": "Cin cin! Alla nostra!",
+        "translation": "Cheers! To ours!"
+      }
+    },
+    "grammar_comparison": "French/Spanish/Italian all have a 'health' toast: santé/salud/salute. Italian 'cin cin' mimics clinking glasses."
+  }
+]
